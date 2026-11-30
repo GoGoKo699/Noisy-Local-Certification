@@ -253,6 +253,8 @@ All source pointers distinguish textbook foundations from the canonical project 
 - **Conceptual connection:** The order of encoding, irreversible noise and detection determines what information redundancy can protect. Independent repetition errors are a load-bearing assumption.
 - **Source pointers:** Watrous [§§2.2.1–2.2.3][W2] and [§1.2.2][W1]; project [acquisition §§4–7](../science/acquisition-and-control.md#4-repeated-qnd-reports).
 
+  The [shallow-circuit comparison](../science/noisy-readout-sister.md) uses the same bit-flip detector with coherent replay before acquisition. Track the resource that is charged in each model and explain why counting the returned signs works for the circuit test.
+
 ### M30 — The complete scientific account and its boundaries
 
 - **Central question:** What does the project establish about known-state testing, and which conclusions require different evidence or resources?

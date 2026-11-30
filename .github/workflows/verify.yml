@@ -80,13 +80,17 @@ jobs:
         run: |
           export NODE_PATH="$RUNNER_TEMP/hosted-deps/node_modules"
           export PLAYWRIGHT_BROWSERS_PATH="$RUNNER_TEMP/playwright-browsers"
-          node verification/hosted/capture_hosted_math.cjs \
-            --root "$GITHUB_WORKSPACE" \
-            --repository "$SOURCE_REPOSITORY" \
-            --revision "$SOURCE_REVISION" \
-            --output "$RUNNER_TEMP/hosted-verification" \
-            --contract verification/math-contract.json \
-            --python python
+          previous=""
+          for attempt in $(seq 1 8); do
+            output="$RUNNER_TEMP/hosted-verification/attempt-$attempt"
+            args=(--root "$GITHUB_WORKSPACE" --repository "$SOURCE_REPOSITORY" --revision "$SOURCE_REVISION" --output "$output" --contract verification/math-contract.json --python python)
+            if [[ -n "$previous" ]]; then args+=(--resume-from "$previous"); fi
+            if node verification/hosted/capture_hosted_math.cjs "${args[@]}"; then exit 0; else status=$?; fi
+            report="$output/hosted-report.json"
+            if ! test -f "$report" || ! grep -Eq 'transport_failure:.*HTTP (502|503|504)' "$report"; then exit "$status"; fi
+            previous="$output"
+          done
+          exit "$status"
       - name: Preserve hosted reports, HTML, and screenshots
         if: ${{ always() }}
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2

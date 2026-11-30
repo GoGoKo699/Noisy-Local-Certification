@@ -29,6 +29,8 @@ Ideal local constant-copy certification and fixed-measurement noise suppression 
 
 Start with [the experiment, assumptions and theorem map](science/model-and-results.md). The [science index](science/README.md) connects the complete proofs, fidelity threshold, circuit-design extension and acquisition/control comparisons. The [reference list](references/REFERENCES.md) gives source versions and theorem locations.
 
+The sister project [Quantum Shallow Circuit Certification](https://github.com/GoGoKo699/Quantum-Shallow-Circuit-Certification) studies the same bit-flip detector in a circuit experiment with product probes and forward replay. [Compare the two acquisition models](science/noisy-readout-sister.md).
+
 ## Learn the mechanism
 
 The [conceptual introduction](learning/README.md) starts with one imperfect measurement bit and builds toward the many-qubit sample law. Follow the shared [30-milestone map](learning/MILESTONES.md), with 12 foundation milestones and 18 developing the contribution. John Watrous's *The Theory of Quantum Information* (2018) is the single educational anchor; the [source bridge](learning/WATROUS_BRIDGE.md) identifies selected readings, translates notation and connects them to the project-specific arguments.
