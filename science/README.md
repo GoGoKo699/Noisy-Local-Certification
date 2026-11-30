@@ -11,4 +11,6 @@ Read the account in this order:
 5. [Circuit targets](circuit-targets.md): quantitative approximate-design transfer, polynomial preparation cost and supplied inverse control.
 6. [Acquisition and control](acquisition-and-control.md): separable measurements after local depolarization, the global typical-error-span test and resources that change the measurement architecture.
 
+For a second experiment with the same detector, see [noisy shallow-circuit return tests](noisy-readout-sister.md). The state-copy result and the circuit result charge different access to the quantum system.
+
 The [comparison with existing work](../references/RELATED_WORK.md) gives the scope of the contribution and the [reference list](../references/REFERENCES.md) identifies the primary sources. The [reproduction guide](../code/README.md) states which finite identities are checked and which claims are analytical.

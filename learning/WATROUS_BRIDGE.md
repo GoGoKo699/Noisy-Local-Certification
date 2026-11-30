@@ -86,6 +86,8 @@ and is then measured ideally. Here $`\Omega`$ is the completely depolarizing cha
 
 For the acquisition extension, each copy may undergo an arbitrary separable POVM across its sites; classical adaptation between copies is allowed. This extension does not assert a converse for joint quantum memories spanning copies. The [acquisition and control account](../science/acquisition-and-control.md) states and compares these experiments.
 
+The [shallow-circuit comparison](../science/noisy-readout-sister.md) applies the same local detector to a known return label. Use [Watrous §3.3.2](https://cs.uwaterloo.ca/~watrous/TQI/TQI.3.pdf) to identify what the diamond-distance promise means before tracing how the circuit amplifies a signal with forward replay. Then use [§5.1](https://cs.uwaterloo.ca/~watrous/TQI/TQI.5.pdf) to compare information from a complete classical transcript in the two experiments.
+
 ## Steps supplied by the project
 
 The book establishes the foundations; the following arguments are supplied in the scientific account.
