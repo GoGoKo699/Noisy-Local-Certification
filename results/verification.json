@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-10-30T15:39:05.500341+00:00",
+  "checked_at_utc": "2026-11-30T11:51:39.698667+00:00",
   "environment": {
     "python": "3.12.14",
     "numpy": "2.3.5"
@@ -249,6 +249,104 @@
     "maximum_adaptive_probability_error": 1.3877787807814457e-16,
     "maximum_interleaved_kl_error": 1.8041124150158794e-16
   },
+  "correlated_readout": {
+    "status": "pass",
+    "seed": 20261130113257,
+    "tolerance": 2e-12,
+    "maximum_identity_error": 1.3322676295501878e-15,
+    "interleaved": {
+      "full_transcripts": 16,
+      "maximum_branch_probability_error": 2.0816681711721685e-17,
+      "maximum_probability_sum_error": 1.3322676295501878e-15,
+      "hybrid_relative_entropy_error": 5.551115123125783e-17
+    },
+    "detector_examples": [
+      {
+        "n": 2,
+        "error_law": "uniform",
+        "centered_collision": 0.0,
+        "reported_chi_squared": 4.930380657631324e-32,
+        "maximum_identity_error": 2.220446049250313e-16
+      },
+      {
+        "n": 2,
+        "error_law": "common_flip",
+        "centered_collision": 0.25,
+        "reported_chi_squared": 0.36653404167287507,
+        "maximum_identity_error": 2.220446049250313e-16
+      },
+      {
+        "n": 2,
+        "error_law": "symmetric_markov",
+        "centered_collision": 0.0729,
+        "reported_chi_squared": 0.10688132655181037,
+        "maximum_identity_error": 4.440892098500626e-16
+      },
+      {
+        "n": 2,
+        "error_law": "single_parity",
+        "centered_collision": 0.09000000000000001,
+        "reported_chi_squared": 0.13195225500223512,
+        "maximum_identity_error": 4.440892098500626e-16
+      },
+      {
+        "n": 4,
+        "error_law": "uniform",
+        "centered_collision": 0.0,
+        "reported_chi_squared": 1.1093356479670479e-31,
+        "maximum_identity_error": 3.3306690738754696e-16
+      },
+      {
+        "n": 4,
+        "error_law": "common_flip",
+        "centered_collision": 0.4375,
+        "reported_chi_squared": 0.7734980493231808,
+        "maximum_identity_error": 4.440892098500626e-16
+      },
+      {
+        "n": 4,
+        "error_law": "symmetric_markov",
+        "centered_collision": 0.072167911956,
+        "reported_chi_squared": 0.15573222597946174,
+        "maximum_identity_error": 4.440892098500626e-16
+      },
+      {
+        "n": 4,
+        "error_law": "single_parity",
+        "centered_collision": 0.022500000000000003,
+        "reported_chi_squared": 0.00543203773026674,
+        "maximum_identity_error": 3.3306690738754696e-16
+      },
+      {
+        "n": 8,
+        "error_law": "uniform",
+        "centered_collision": 0.0,
+        "reported_chi_squared": 4.930380657631324e-32,
+        "maximum_identity_error": 1.1102230246251565e-16
+      },
+      {
+        "n": 8,
+        "error_law": "common_flip",
+        "centered_collision": 0.49609375,
+        "reported_chi_squared": 0.5173743964207242,
+        "maximum_identity_error": 2.220446049250313e-16
+      },
+      {
+        "n": 8,
+        "error_law": "symmetric_markov",
+        "centered_collision": 0.019517492713076713,
+        "reported_chi_squared": 0.017047521304083792,
+        "maximum_identity_error": 2.220446049250313e-16
+      },
+      {
+        "n": 8,
+        "error_law": "single_parity",
+        "centered_collision": 0.0014062500000000004,
+        "reported_chi_squared": 5.07056635680292e-05,
+        "maximum_identity_error": 8.326672684688674e-16
+      }
+    ]
+  },
   "fidelity": {
     "passed": true,
     "seed": 61030,
@@ -359,36 +457,39 @@
     }
   },
   "input_sha256": {
-    ".github/workflows/verify.yml": "9b772651d3d4bd96e7da22d764c419efbde8d643c563061618b9b9272e407b0b",
-    "README.md": "8e796eb925ddd9b261d0636e3028c4452d22458079c3db82bfe78276477e8dfa",
-    "code/README.md": "0314042ab355d821384a096ad2ad3bf47ba508d197b7471378f1db8551d85d67",
+    ".github/workflows/verify.yml": "b549154050ae50e4150a942ac0359c6e1fdfac7db08ad1b787a51a8e100c929d",
+    "README.md": "bb7afc229ee10bec72514a4ed5827366b510090d3fba1b96156d7f27ed3b1214",
+    "code/README.md": "a27fc7a519ea3cb801a60b96febcd4ffda17a4b7fa66fc74f0b37ff01cd5e8b5",
     "code/core_checks.py": "1bec643e4d08448f1840779bde2c5e5d56970e70aede7d2dd7c4b57fabf5640f",
+    "code/correlated_checks.py": "c139031d867ef391d634a8c74b13099430bfebd95d61de209884513279e20aa9",
     "code/fidelity_checks.py": "2e257427ab40e9776ae53a08fab0b3bd280329ae0b8ff0ee2bdd9369d144cdbc",
-    "code/verify.py": "ac47d3aa0912dfe5de00d8f9285f14076d51f8ee2c71ea27f1d2478a568fd5d0",
-    "learning/MILESTONES.md": "241f717d8253f6e0cb186329064609c68bc60f32f5d685a24aa8607aadd98d44",
-    "learning/README.md": "f4701f18b138e62ca4e9186f2922149e8173a364e0acea896073a634b94859d5",
-    "learning/WATROUS_BRIDGE.md": "df15f13597cf143c6ade911bcd33498a5b0b0c4a379010933d45dca94ee04d97",
-    "llms.txt": "9e4d909b722128c5c104dd4e46f21ff13b8b6c8359b8b1f649ea99a2e0f575fb",
-    "references/REFERENCES.md": "0944055cbfa5bd20f1b6ad8cc70a0e172f667897f01708fcbdf6822edebe05e1",
-    "references/RELATED_WORK.md": "90029fdc405ddfa9d89ec93bb9193b070d9b59eafaf4a3e570674947ab8a7e8c",
+    "code/verify.py": "bf223f464f9d79cb456c8ca0975d17d83cdcf950587a416edd824a281ed71d86",
+    "learning/MILESTONES.md": "7a1e580d09424fc5761d39027b3d5db43ecbd75f40e8b821707747666acd3296",
+    "learning/README.md": "74e65fe7fe4cb5c9d5e73fa7ddbbf4e6017132808a53cc8d06179993ec3cf81b",
+    "learning/WATROUS_BRIDGE.md": "00ea0e9af6d1d2918df9c2480aaee652b27a034752d6e4d5974d99d62d5867bd",
+    "llms.txt": "e35e66a1130e16f7172464bf033a1aab9c9739e0ac2ac5f8e1fff4d0f227761e",
+    "references/REFERENCES.md": "3f005525fb9a5407d1f0fa7d360f6a23fe91272363d8bb95efb99805aa18ff36",
+    "references/RELATED_WORK.md": "83f5144f1f2e418904a5d7866d1007773fb7ae55f674c8d1ad1fb698861d5ba8",
     "requirements.txt": "7bd6b8946940b79948c548c8048e545684b91c8edc9444d8dfc0c8f76a97c0a7",
-    "science/README.md": "a1ff7f49e5544c238322bb088acc922c53a291b81dd09da6cf9f6ef9c375d9e9",
-    "science/acquisition-and-control.md": "d26f29d13def2e00b02dbb2a345946dcb75f6104fc056ebf4cfc770cad161c46",
-    "science/binary-sample-law.md": "f5a7dfc99643da1c0001f0a716ebd78c7e29f8ff02464eea0408101cc90710e5",
-    "science/circuit-targets.md": "fdf63f595a2310b363b806ad68e2082a0f1c04d65ab5707ab6fb5a9864f6a82c",
-    "science/fidelity-certification.md": "4903b9b43885a0678d740deebc447dcd0680fe550a1175d609cca156120eed77",
-    "science/model-and-results.md": "1a43c272307f0691c670a6b0e8e7478d3a03bc47845e75180f0ca881c6ae3b78",
-    "science/uniform-concentration.md": "c30dd3e70d72ba208a12e5e982462d08adef7827f39029970cf26fc7e99ad0b9",
-    "verification/README.md": "16d7a59335ffbe4e59984c5d90e347e2890d0c485a33b4d07513a774b775ccd9",
-    "verification/hosted/capture_hosted_math.cjs": "49182eaf354e86f685a4976814d672de5d7329a2d9e42f62a5227e2bc07c2d18",
+    "science/README.md": "40dafc75eb882f2d5d5905e3066d0bbcad9075bc5a1dd1f56a88174637608f32",
+    "science/acquisition-and-control.md": "9c5d8c2cc2e68d9c947211a3b4bd98b745badc6cb56b6f964ccdccaec6024356",
+    "science/binary-sample-law.md": "1ca437d2987d28a973be567d79b824f4685e1a5874c947ddd6d5b4dbe82b485d",
+    "science/circuit-targets.md": "5be7a69b28bc27838d236949cf7479344ff26dc61d3e8ab773d6be223c51fd70",
+    "science/correlated-readout.md": "9e9fa0927c66201afe8228c6c40b9167e8be655fa466a3005af786c232efe375",
+    "science/fidelity-certification.md": "3033331c3dd9bcb7ca86b19c5e7e14ec7ec7643bd86a22b9fc7ea6bc7522eb08",
+    "science/model-and-results.md": "ede2baa0436ef737048634d8dee6f1d068c5a7815fddcee92803645e9bda934d",
+    "science/noisy-readout-sister.md": "3bcd7c7f02ce7734c8ded30679b4eb25127f1c016022c7c1590902594ca34205",
+    "science/uniform-concentration.md": "4173e19a3f637d39c9ca533ca6c4bbfb13923641fd17b5616287c1a2288f485e",
+    "verification/README.md": "4751f1ac93c7ad5bdc40713b7925b0bd012fde3e8e8733acb3138df5006b0753",
+    "verification/hosted/capture_hosted_math.cjs": "d8b629acce7a2d240bb65f76ec60ebb558c65c3ad66226d9e05103e49c96c970",
     "verification/hosted/check_rendered_math.py": "edbc2d72af94e96b78166d74b66fcea150134f2f3ebaaea121e9057768e1dbfe",
-    "verification/math-contract.json": "62b04c23c114a07e766e3be0fc4a07cd2e098c867c76b8254a90886053b8354f"
+    "verification/math-contract.json": "c7a1d90f4f45bfab785e5f41d4a374d826607268d87e23cc42811d24b10930a9"
   },
   "scope": "Finite formula, instrument and score checks. Analytical proofs establish the asymptotic claims.",
   "status": "pass",
   "navigation": {
     "status": "pass",
-    "relative_file_links_checked": 163,
+    "relative_file_links_checked": 187,
     "scope": "Relative file destinations; hosted anchor rendering is reviewed separately."
   }
 }

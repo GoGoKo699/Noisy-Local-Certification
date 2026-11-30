@@ -12,8 +12,9 @@ Let $`d=2^n`$, $`\tau=I/d`$, $`s=1-2q`$, and $`0\lt q\lt 1/2`$. Define the singl
 \begin{gathered}
 \mathcal D_q(X)=sX+q\,\mathrm{tr}(X)I.
 \end{gathered}
-\tag{1}
 ```
+
+Equation (1).
 
 It is trace preserving, unital, self-adjoint in the Hilbert–Schmidt inner product, and multiplies Bloch vectors by $`s`$.
 
@@ -46,8 +47,9 @@ F_\pm(u)
 =\frac{I\pm s\,u\cdot\sigma}{2}
 =\mathcal D_q^\dagger(P_\pm(u)).
 \end{gathered}
-\tag{2}
 ```
+
+Equation (2).
 
 For an adaptive local protocol, fix its random seed and its complete reported path $`y`$. Every axis and the order of measured sites are then fixed along that path. Summing the hidden ideal outcomes with their BSC probabilities produces a tensor product of the effects in (2), one per site. The same tensor product is obtained by applying $`\mathcal D_q^{\otimes n}`$ first and then executing the corresponding clean projective protocol with its observed outcomes as the feedback record.
 
@@ -59,8 +61,9 @@ E=\bigotimes_{j=1}^n
 \frac{I+s\,u_j\cdot\sigma}{2},
 \qquad |u_j|\le1.
 \end{gathered}
-\tag{3}
 ```
+
+Equation (3).
 
 The equivalence is an equality of the outcome laws for this one-use architecture. It does not identify the two physical instruments for future measurements of the same qubit. Repeating a noisy classical report after a clean nondemolition projection is therefore not modeled by applying (1) once and receiving an ideal measurement record.
 
@@ -74,8 +77,9 @@ Suppose a target $`\psi`$ satisfies the uniform event
 \le\delta
 \quad\text{for every product }E\text{ in (3)}.
 \end{gathered}
-\tag{4}
 ```
+
+Equation (4).
 
 [Uniform concentration](uniform-concentration.md) establishes (4) for Haar-typical targets, with
 
@@ -86,8 +90,9 @@ Suppose a target $`\psi`$ satisfies the uniform event
 \qquad
 a=1-q,\quad b=a^2+q^2.
 \end{gathered}
-\tag{5}
 ```
+
+Equation (5).
 
 [Polynomial circuit targets](circuit-targets.md) establishes the corresponding event for the specified approximate-design ensembles.
 
@@ -101,8 +106,9 @@ a=1-q,\quad b=a^2+q^2.
 {\mathrm{tr}(M_y\tau)}
 \le1+\delta.
 \end{gathered}
-\tag{6}
 ```
+
+Equation (6).
 
 **Proof.** A nonzero separable positive effect has a finite decomposition
 
@@ -111,8 +117,9 @@ a=1-q,\quad b=a^2+q^2.
 M_y=\sum_k\bigotimes_{j=1}^n F_{ykj},
 \qquad F_{ykj}\ge0.
 \end{gathered}
-\tag{7}
 ```
+
+Equation (7).
 
 Terms containing a zero-trace factor are zero and can be dropped. For every remaining local factor write
 
@@ -144,8 +151,9 @@ w_{yk}=
 \qquad
 \sum_k w_{yk}=1,
 \end{gathered}
-\tag{8}
 ```
+
+Equation (8).
 
 where each $`E_{yk}`$ has the form (3). Trace preservation gives the normalization, and positivity gives $`w_{yk}\ge0`$. Since $`\mathcal D_q^{\otimes n}(\tau)=\tau`$, the likelihood ratio in (6) is exactly
 
@@ -169,8 +177,9 @@ Let $`P`$ and $`Q`$ be the single-copy record laws under the noisy target and un
 \qquad
 D(P\|Q)\le\delta_n^2.
 \end{gathered}
-\tag{9}
 ```
+
+Equation (9).
 
 This remains true conditional on any preceding classical record, because (4) is uniform over the next target-dependent POVM. For $`N`$ independent copies processed by such copywise POVMs, the relative-entropy chain rule gives
 
@@ -178,8 +187,9 @@ This remains true conditional on any preceding classical record, because (4) is 
 \begin{gathered}
 D(P^{(N)}\|Q^{(N)})\le N\delta_n^2.
 \end{gathered}
-\tag{10}
 ```
+
+Equation (10).
 
 Both errors at most $`1/3`$ require $`N\delta_n^2\ge2/9`$. Thus for fixed $`q`$,
 
@@ -187,8 +197,9 @@ Both errors at most $`1/3`$ require $`N\delta_n^2\ge2/9`$. Thus for fixed $`q`$,
 \begin{gathered}
 N\ge c_q\,n^{-2}b^{-n}.
 \end{gathered}
-\tag{11}
 ```
+
+Equation (11).
 
 The computational-basis measurement after acquisition has exactly the BSC outcome law used by the matching test in [Binary sample law](binary-sample-law.md). Its upper bound also applies here. Hence the same exponent $`-\log b`$ is optimal even among these arbitrary copywise separable POVMs.
 
@@ -212,8 +223,9 @@ with
 p_0=1-\frac{3q}{2},\qquad
 p_1=p_2=p_3=\frac q2.
 \end{gathered}
-\tag{12}
 ```
+
+Equation (12).
 
 Let
 
@@ -222,8 +234,9 @@ Let
 h(q)=H_4(p)
 =-\sum_{\ell=0}^3p_\ell\log_2p_\ell.
 \end{gathered}
-\tag{13}
 ```
+
+Equation (13).
 
 **Proposition 2 — a typical-error-span test.** Fix $`q`$ with $`h(q)\lt 1`$, and choose $`0\lt \xi\lt 1-h(q)`$. For every known pure target $`\psi`$ there is a two-outcome global POVM on one acquired copy whose false-rejection and false-acceptance probabilities satisfy
 
@@ -237,8 +250,9 @@ h(q)=H_4(p)
 \qquad
 R(q)=\log_2\frac{1-3q/2}{q/2}.
 \end{aligned}
-\tag{14}
 ```
+
+Equation (14).
 
 The hypotheses are $`\mathcal D_q^{\otimes n}(\psi)`$ and $`\tau`$. Haar randomness is not assumed in this proposition.
 
@@ -253,8 +267,9 @@ T_{n,\xi}
 e:-\frac1n\log_2p_e\le h(q)+\xi
 \right\}.
 \end{gathered}
-\tag{15}
 ```
+
+Equation (15).
 
 This set depends on the channel and on $`n,\xi`$, not on the target.
 Every string in it has probability at least $`2^{-n[h(q)+\xi]}`$, so
@@ -263,8 +278,9 @@ Every string in it has probability at least $`2^{-n[h(q)+\xi]}`$, so
 \begin{gathered}
 |T_{n,\xi}|\le2^{n[h(q)+\xi]}.
 \end{gathered}
-\tag{16}
 ```
+
+Equation (16).
 
 For independent errors, the variables $`-\log_2p_{e_j}`$ have mean $`h(q)`$ and range of length $`R(q)`$. Hoeffding's inequality gives
 
@@ -273,8 +289,9 @@ For independent errors, the variables $`-\log_2p_{e_j}`$ have mean $`h(q)`$ and 
 \sum_{e\notin T_{n,\xi}}p_e
 \le\exp\!\left[-\frac{2n\xi^2}{R(q)^2}\right].
 \end{gathered}
-\tag{17}
 ```
+
+Equation (17).
 
 Let $`\Pi_\psi`$ be the orthogonal projector onto
 
@@ -285,8 +302,9 @@ Let $`\Pi_\psi`$ be the orthogonal projector onto
 \mathrm{span}
 \{P_e|\psi\rangle:e\in T_{n,\xi}\}.
 \end{gathered}
-\tag{18}
 ```
+
+Equation (18).
 
 The vectors in (18) need not be orthogonal or linearly independent. For every included error, its entire state lies in the span. Therefore
 
@@ -299,8 +317,9 @@ The vectors in (18) need not be orthogonal or linearly independent. For every in
 \langle\psi|P_e^\dagger\Pi_\psi P_e|\psi\rangle\\
 &\ge\sum_{e\in T_{n,\xi}}p_e.
 \end{aligned}
-\tag{19}
 ```
+
+Equation (19).
 
 Under the maximally mixed hypothesis,
 
@@ -311,8 +330,9 @@ Under the maximally mixed hypothesis,
 \le\frac{|T_{n,\xi}|}{2^n}
 \le2^{-n[1-h(q)-\xi]}.
 \end{gathered}
-\tag{20}
 ```
+
+Equation (20).
 
 Accepting the target on outcome $`\Pi_\psi`$ proves (14). $`\square`$
 
@@ -326,8 +346,9 @@ Taking $`\xi=[1-h(q)]/2`$ makes both errors exponentially small. In particular,
 \ge1-\alpha_n-\beta_n
 =1-e^{-\Omega_q(n)}.
 \end{gathered}
-\tag{21}
 ```
+
+Equation (21).
 
 The equation $`h(q)=1`$ has the unique solution in $`(0,1/2)`$
 
@@ -335,8 +356,9 @@ The equation $`h(q)=1`$ has the unique solution in $`(0,1/2)`$
 \begin{gathered}
 q_*=0.12619308327682116\ldots.
 \end{gathered}
-\tag{22}
 ```
+
+Equation (22).
 
 Indeed, $`h'(q)=\tfrac32\log_2[(1-3q/2)/(q/2)]>0`$ on this interval. In the alternative convention
 $`\mathcal D(\rho)=(1-p)\rho+pI/2`$, the sufficient range is
@@ -365,8 +387,9 @@ q_r=
 \exp[-2r(1/2-q)^2]
 =e^{-rs^2/2}.
 \end{gathered}
-\tag{23}
 ```
+
+Equation (23).
 
 Consider an ideal protocol in the one-use local model, using at most $`T_0`$ source copies and hence at most $`nT_0`$ ideal outcome bits. Couple it to a protocol using these repeated reports and the same random choices. Until the first incorrectly decoded bit, their adaptive measurement choices agree. A union bound gives a discrepancy probability at most $`nT_0q_r`$. Thus
 
@@ -374,8 +397,9 @@ Consider an ideal protocol in the one-use local model, using at most $`T_0`$ sou
 \begin{gathered}
 r\ge\frac{2}{s^2}\log\frac{nT_0}{\eta},
 \end{gathered}
-\tag{24}
 ```
+
+Equation (24).
 
 rounded up to an odd integer, makes the final transcript distributions differ in total variation by at most $`\eta`$.
 
@@ -420,8 +444,9 @@ U^\dagger\mathcal D_q^{\otimes n}
 \ne
 \mathcal D_q^{\otimes n}(|0^n\rangle\langle0^n|).
 \end{gathered}
-\tag{25}
 ```
+
+Equation (25).
 
 The channel is covariant under separate one-qubit rotations, not arbitrary entangling unitaries. The global span test in Section 3 is the established comparison after the acquisition layer; its efficient implementation remains a separate question.
 

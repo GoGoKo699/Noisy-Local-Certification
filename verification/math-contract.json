@@ -28,38 +28,38 @@
     {
       "path": "science/uniform-concentration.md",
       "index": 18,
-      "source_sha256": "5dcf8636667a5b0fe76daef0c1eaf882b27bbd98cd3508720726bbc4116b047f",
-      "expected_text": "\n  \n    \n      \n        (1)\n      \n      \n        \n          \n            \n              \n                \n                  \n                \n                \n                  δ\n                  n\n                \n                (\n                q\n                )\n                =\n                \n                  C\n                  \n                    \n                      unif\n                    \n                  \n                \n                \n                  [\n                  n\n                  \n                    \n                  \n                  \n                    b\n                    \n                      n\n                      \n                        /\n                      \n                      2\n                    \n                  \n                  +\n                  \n                    n\n                    2\n                  \n                  \n                    a\n                    n\n                  \n                  ]\n                \n                .\n                \n                  \n                \n              \n            \n          \n        \n      \n    \n  \n"
+      "source_sha256": "4bdd6f1eba2f60c9740a18b55240f21c9b2c907b5abcd49cf99ec828948b662f",
+      "expected_text": "\n      \n      \n        \n          \n            \n              \n                \n                  \n                \n                \n                  δ\n                  n\n                \n                (\n                q\n                )\n                =\n                \n                  C\n                  \n                    \n                      unif\n                    \n                  \n                \n                \n                  [\n                  n\n                  \n                    \n                  \n                  \n                    b\n                    \n                      n\n                      \n                        /\n                      \n                      2\n                    \n                  \n                  +\n                  \n                    n\n                    2\n                  \n                  \n                    a\n                    n\n                  \n                  ]\n                \n                .\n                \n                  \n                \n              \n            \n          \n        \n      \n    \n  \n"
     },
     {
       "path": "science/uniform-concentration.md",
       "index": 21,
-      "source_sha256": "b6a649d793ac658fb397b0ecf529c5b99f6ad65fca8f2617abfd78e604f210b5",
-      "expected_text": "\n  \n    \n      \n        (2)\n      \n      \n        \n          \n            \n              \n                \n                  \n                \n                \n                  sup\n                  \n                    u\n                    ∈\n                    (\n                    \n                      S\n                      2\n                    \n                    \n                      )\n                      n\n                    \n                  \n                \n                \n                  |\n                  d\n                  ⟨\n                  ψ\n                  |\n                  \n                    E\n                    s\n                  \n                  (\n                  u\n                  )\n                  |\n                  ψ\n                  ⟩\n                  −\n                  1\n                  |\n                \n                ≤\n                \n                  δ\n                  n\n                \n                (\n                q\n                )\n                .\n                \n                  \n                \n              \n            \n          \n        \n      \n    \n  \n"
+      "source_sha256": "213e21a0070740205e53132d43961da2a9d0e7b75b227c3182e4e88bf07bbd86",
+      "expected_text": "\n      \n      \n        \n          \n            \n              \n                \n                  \n                \n                \n                  sup\n                  \n                    u\n                    ∈\n                    (\n                    \n                      S\n                      2\n                    \n                    \n                      )\n                      n\n                    \n                  \n                \n                \n                  |\n                  d\n                  ⟨\n                  ψ\n                  |\n                  \n                    E\n                    s\n                  \n                  (\n                  u\n                  )\n                  |\n                  ψ\n                  ⟩\n                  −\n                  1\n                  |\n                \n                ≤\n                \n                  δ\n                  n\n                \n                (\n                q\n                )\n                .\n                \n                  \n                \n              \n            \n          \n        \n      \n    \n  \n"
     },
     {
       "path": "science/circuit-targets.md",
       "index": 9,
-      "source_sha256": "611af71ebb74bc761801d288a8fc4e5c22096582e7888874ceea0caedead6d4a",
-      "expected_text": "\n  \n    \n      \n        (1)\n      \n      \n        ‖\n        \n          M\n          t\n        \n        (\n        ν\n        )\n        −\n        \n          M\n          t\n        \n        (\n        \n          Haar\n        \n        )\n        \n          ‖\n          1\n        \n        ≤\n        ϵ\n        ,\n        \n          \n        \n        \n          M\n          t\n        \n        (\n        \n          Haar\n        \n        )\n        =\n        \n          \n            Π\n            \n              \n                sym\n              \n            \n            \n              (\n              t\n              )\n            \n          \n          \n            \n              (\n            \n            \n              \n                d\n                +\n                t\n                −\n                1\n              \n              t\n            \n            \n              )\n            \n          \n        \n        .\n      \n    \n  \n"
+      "source_sha256": "fb2c792aa8fb316b21100a61097cecb6e62682f57c05c3e1012aa6ca1e553192",
+      "expected_text": "\n      \n      \n        ‖\n        \n          M\n          t\n        \n        (\n        ν\n        )\n        −\n        \n          M\n          t\n        \n        (\n        \n          Haar\n        \n        )\n        \n          ‖\n          1\n        \n        ≤\n        ϵ\n        ,\n        \n          \n        \n        \n          M\n          t\n        \n        (\n        \n          Haar\n        \n        )\n        =\n        \n          \n            Π\n            \n              \n                sym\n              \n            \n            \n              (\n              t\n              )\n            \n          \n          \n            \n              (\n            \n            \n              \n                d\n                +\n                t\n                −\n                1\n              \n              t\n            \n            \n              )\n            \n          \n        \n        .\n      \n    \n  \n"
     },
     {
       "path": "science/circuit-targets.md",
       "index": 25,
-      "source_sha256": "beea616bdee9ca01c4d1f7bef52bedcf34995f1cdc9ee1e617ac15037e8fc425",
-      "expected_text": "\n  \n    \n      \n        (4)\n      \n      \n        \n          \n            c\n            q\n          \n          \n            n\n            2\n          \n        \n        \n          \n        \n        \n          b\n          \n            −\n            n\n          \n        \n         \n        ≤\n         \n        \n          N\n          ∗\n        \n        (\n        ψ\n        ,\n        q\n        )\n         \n        ≤\n         \n        \n          C\n          q\n        \n        \n          b\n          \n            −\n            n\n          \n        \n        .\n      \n    \n  \n"
+      "source_sha256": "8098d5730a9cd33b18c0ff36601b67b336ef47462370680ed432690b0892988a",
+      "expected_text": "\n      \n      \n        \n          \n            c\n            q\n          \n          \n            n\n            2\n          \n        \n        \n          \n        \n        \n          b\n          \n            −\n            n\n          \n        \n         \n        ≤\n         \n        \n          N\n          ∗\n        \n        (\n        ψ\n        ,\n        q\n        )\n         \n        ≤\n         \n        \n          C\n          q\n        \n        \n          b\n          \n            −\n            n\n          \n        \n        .\n      \n    \n  \n"
     },
     {
       "path": "science/circuit-targets.md",
       "index": 28,
-      "source_sha256": "00aa211e67b9fb55b35b43ec7b7e21ce9d7e16c8eda91e7dee149d2dc31fa15d",
-      "expected_text": "\n  \n    \n      \n        (5)\n      \n      \n        κ\n        =\n        32\n        ,\n        \n          \n        \n        K\n        =\n        160.\n      \n    \n  \n"
+      "source_sha256": "8b022cbb33c94103d91001c22a788e0c9d5bf4201eee478598e4aaff23571ab4",
+      "expected_text": "\n      \n      \n        κ\n        =\n        32\n        ,\n        \n          \n        \n        K\n        =\n        160.\n      \n    \n  \n"
     },
     {
       "path": "science/fidelity-certification.md",
       "index": 76,
-      "source_sha256": "449f11f9c301d83b0c492964cc306530492d9a19ddc7b4170f854b56cf31c4f5",
-      "expected_text": "\n  \n    \n      \n        (13)\n      \n      \n        N\n        ≥\n        \n          ⌈\n          \n            \n              18\n              \n                \n              \n              (\n              1\n              −\n              2\n              q\n              \n                )\n                \n                  −\n                  2\n                  n\n                \n              \n            \n            \n              G\n              2\n            \n          \n          log\n          ⁡\n          \n            1\n            α\n          \n          ⌉\n        \n      \n    \n  \n"
+      "source_sha256": "abcdc6ceb2601fd82e20344731bcc4dc6c8404dd4d36e38c44ea1f00358268ff",
+      "expected_text": "\n      \n      \n        N\n        ≥\n        \n          ⌈\n          \n            \n              18\n              \n                \n              \n              (\n              1\n              −\n              2\n              q\n              \n                )\n                \n                  −\n                  2\n                  n\n                \n              \n            \n            \n              G\n              2\n            \n          \n          log\n          ⁡\n          \n            1\n            α\n          \n          ⌉\n        \n      \n    \n  \n"
     },
     {
       "path": "science/fidelity-certification.md",
@@ -70,8 +70,39 @@
     {
       "path": "science/acquisition-and-control.md",
       "index": 48,
-      "source_sha256": "d0eb9ab857770771f977e05f49f9ae8064abccc265e869c416c1cafe86c4ab46",
-      "expected_text": "\n  \n    \n      \n        (13)\n      \n      \n        h\n        (\n        q\n        )\n        =\n        \n          H\n          4\n        \n        (\n        p\n        )\n        =\n        −\n        \n          ∑\n          \n            ℓ\n            =\n            0\n          \n          3\n        \n        \n          p\n          ℓ\n        \n        \n          log\n          2\n        \n        ⁡\n        \n          p\n          ℓ\n        \n        .\n      \n    \n  \n"
+      "source_sha256": "bce7ec0861438a61e595345947694d6c60751d8c98886568217b7928131b3e86",
+      "expected_text": "\n      \n      \n        h\n        (\n        q\n        )\n        =\n        \n          H\n          4\n        \n        (\n        p\n        )\n        =\n        −\n        \n          ∑\n          \n            ℓ\n            =\n            0\n          \n          3\n        \n        \n          p\n          ℓ\n        \n        \n          log\n          2\n        \n        ⁡\n        \n          p\n          ℓ\n        \n        .\n      \n    \n  \n"
+    },
+    {
+      "path": "science/correlated-readout.md",
+      "index": 7,
+      "source_sha256": "81a317203a4764a4261d7608678d19bd95a91ded653d1ccaa7d636a18ae09358",
+      "required_text": [
+        "V",
+        "μ",
+        "∑"
+      ]
+    },
+    {
+      "path": "science/correlated-readout.md",
+      "index": 11,
+      "source_sha256": "6c9763c9623f1dadf3172668c13b5aae0b3de0e394f1258d22fe93fd506172fa",
+      "required_text": [
+        "V",
+        "μ",
+        "opt",
+        "≤"
+      ]
+    },
+    {
+      "path": "science/correlated-readout.md",
+      "index": 96,
+      "source_sha256": "f782a374697fd6313e0ee991f54b46b0c4828eacb5586cc1c54a9116808f02f2",
+      "required_text": [
+        "V",
+        "μ",
+        "η"
+      ]
     }
   ]
 }

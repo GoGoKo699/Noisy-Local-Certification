@@ -2,6 +2,8 @@
 
 We consider the binary promise that every supplied copy is either a known pure state $`\psi`$ or the maximally mixed state $`\tau=I/2^n`$. Each input qubit supplies at most one destructive projective measurement report, independently corrupted by a known binary symmetric channel. Complete knowledge of the target, unlimited classical computation, and arbitrary classical feedback are allowed.
 
+For a calibrated additive law with correlated errors within a copy, see [the centered collision law](correlated-readout.md). This chapter develops the sharper finite-size bounds for independent errors.
+
 The main result identifies the optimal exponential copy rate. A fixed computational basis attains that rate. The converse applies to all allowed protocols, including protocols that interleave measurements of different copies.
 
 All logarithms are natural. We use the notation
@@ -17,8 +19,10 @@ Let $`C_{\mathrm{unif}}=1024`$ and
 \begin{gathered}
 \delta_n(q)=C_{\mathrm{unif}}
 \left[n b^{n/2}+n^2a^n\right].
-\end{gathered} \tag{1}
+\end{gathered}
 ```
+
+Equation (1).
 
 The event $`\mathcal U_{n,q}`$ is the simultaneous likelihood event of [Theorem 1 in the concentration chapter](uniform-concentration.md). It has Haar probability at least $`1-e^{-80n^2}`$ and controls normalized effects of both complete and partial local records.
 
@@ -51,8 +55,10 @@ For $`0\lt \varepsilon\lt 1/2`$, let $`N_{\mathrm{opt}}(\psi,q,\varepsilon)`$ de
 \begin{gathered}
 k_\varepsilon=(1-2\varepsilon)
 \log\frac{1-\varepsilon}{\varepsilon}>0.
-\end{gathered} \tag{2}
+\end{gathered}
 ```
+
+Equation (2).
 
 ## 2. A transcript identity that covers arbitrary interleaving
 
@@ -69,8 +75,10 @@ H_i(t)=
 \frac{I+s\,y_{ij}(t)v_{ij}(t)\cdot\sigma}{2}
 \;\otimes\!
 \bigotimes_{j\notin J_i(t)} I.
-\end{gathered} \tag{3}
+\end{gathered}
 ```
+
+Equation (3).
 
 The axes, reported signs, and measured subsets in (3) are those specified by this complete branch. For any independent source states $`\rho_1,\ldots,\rho_N`$, the transcript probability density is
 
@@ -78,8 +86,10 @@ The axes, reported signs, and measured subsets in (3) are those specified by thi
 \begin{gathered}
 p_{\rho_1,\ldots,\rho_N}(t)
 =c(t)\prod_{i=1}^N\mathrm{tr}\!\left(\rho_iH_i(t)\right),
-\end{gathered} \tag{4}
+\end{gathered}
 ```
+
+Equation (4).
 
 where $`c(t)`$ is common to all source states. One may take the reference measure to be the seed distribution times counting measure on finite report strings, in which case $`c(t)`$ is just the indicator that the branch is allowed by the protocol.
 
@@ -91,8 +101,10 @@ For a specified reported sign $`y`$, summing over the inaccessible ideal sign gi
 \begin{gathered}
 \sum_{z=\pm1}\Pr(y\mid z)P_z(v)
 =\frac{I+s\,y v\cdot\sigma}{2}.
-\end{gathered} \tag{5}
+\end{gathered}
 ```
+
+Equation (5).
 
 On a fixed reported branch, every later choice of axis and site is fixed. Since each site is measured at most once, the ideal projectors acting at different sites commute and have disjoint support. Summing over all inaccessible ideal signs factorizes the product of their independent reporting probabilities, giving (3). Unread sites contribute the identity.
 
@@ -114,16 +126,20 @@ This normalization puts $`I/2`$ on every unread site. Define
 \frac{\mathrm{tr}(\psi H_i(t))}
 {\mathrm{tr}(\tau H_i(t))}
 =d\,\mathrm{tr}(\psi\overline H_i(t)).
-\end{gathered} \tag{6}
+\end{gathered}
 ```
+
+Equation (6).
 
 On $`\mathcal U_{n,q}`$,
 
 ```math
 \begin{gathered}
 |\ell_i(t)-1|\leq\delta_n(q)
-\end{gathered} \tag{7}
+\end{gathered}
 ```
+
+Equation (7).
 
 simultaneously for every copy, every branch, and every target-informed protocol.
 
@@ -136,8 +152,10 @@ Let $`P`$ be the refined transcript law when all source copies are $`\psi`$, and
 \frac{dP}{dQ}(t)=\prod_{i=1}^N\ell_i(t),
 \qquad
 \frac{dP}{dP^{(i)}}(t)=\ell_i(t),
-\end{gathered} \tag{8}
+\end{gathered}
 ```
+
+Equation (8).
 
 on the respective supports. Consequently, on $`\mathcal U_{n,q}`$,
 
@@ -146,8 +164,10 @@ on the respective supports. Consequently, on $`\mathcal U_{n,q}`$,
 D(P\|Q)
 =\sum_{i=1}^N D(P\|P^{(i)})
 \leq N\,\delta_n(q)^2.
-\quad} \tag{9}
+\quad}
 ```
+
+Equation (9).
 
 Here $`D`$ is classical relative entropy in natural logarithms.
 
@@ -165,8 +185,10 @@ D(P\|H)
 &=\mathbb E_H[L\log L]\\
 &\leq\mathbb E_H[L(L-1)]\\
 &=\mathbb E_H[(L-1)^2],
-\end{aligned} \tag{10}
+\end{aligned}
 ```
+
+Equation (10).
 
 where $`\mathbb E_H L=1`$ was used. Applying (10) with $`H=P^{(i)}`$, and then using (7), yields $`D(P\|P^{(i)})\leq\delta_n^2`$. This also proves that all terms in (9) are finite, so the expectation of their finite sum is justified. The convention $`0\log0=0`$ handles vanishing likelihoods.
 
@@ -181,8 +203,10 @@ On $`\mathcal U_{n,q}`$, every allowed protocol whose two conditional errors are
 ```math
 \boxed{\quad
 N\geq\frac{k_\varepsilon}{\delta_n(q)^2}.
-\quad} \tag{11}
+\quad}
 ```
+
+Equation (11).
 
 This holds for arbitrary classical interleaving and adaptive stopping under the deterministic copy cap.
 
@@ -217,8 +241,10 @@ $`\log((1+x)/(1-x))\geq2x`$. Then
 ```math
 \begin{gathered}
 k_\varepsilon\geq2(1-2\varepsilon)^2.
-\end{gathered} \tag{12}
+\end{gathered}
 ```
+
+Equation (12).
 
 Since $`a^2\leq b`$ and $`n+n^2\leq2n^2`$, (11) also gives the uniform bound
 
@@ -229,8 +255,10 @@ N\geq
 \geq
 \frac{(1-2\varepsilon)^2}
 {2C_{\mathrm{unif}}^2n^4b^n}.
-\quad} \tag{13}
+\quad}
 ```
+
+Equation (13).
 
 In particular, for any prescribed sequence $`q=q_n\in[0,1/2]`$,
 
@@ -239,8 +267,10 @@ In particular, for any prescribed sequence $`q=q_n\in[0,1/2]`$,
 N\geq
 \frac{k_\varepsilon}{4C_{\mathrm{unif}}^2n^4}
 \exp\!\left[2nq_n(1-q_n)\right]
-\end{gathered} \tag{14}
+\end{gathered}
 ```
+
+Equation (14).
 
 on an event of Haar probability at least $`1-e^{-80n^2}`$. If $`nq_n/\log n\to\infty`$, this lower bound is superpolynomial for every fixed $`\varepsilon\lt 1/2`$.
 
@@ -259,8 +289,10 @@ and let $`p=p_{\psi,q}`$ be its distribution after independent bit flips:
 \begin{gathered}
 p(x)=\sum_{z\in\{0,1\}^n}
 q^{|x\oplus z|}(1-q)^{n-|x\oplus z|}p_0(z).
-\end{gathered} \tag{15}
+\end{gathered}
 ```
+
+Equation (15).
 
 The alternative $`\tau`$ gives the uniform distribution $`u(x)=1/d`$.
 
@@ -285,8 +317,10 @@ and
 Q_\psi:=\chi^2(p\|u)
 =d\sum_x\left(p(x)-\frac1d\right)^2
 =\sum_{S\ne\varnothing}s^{2|S|}m_S^2.
-\quad} \tag{16}
+\quad}
 ```
+
+Equation (16).
 
 ### Lemma 4. Exact first and second moments of $`Q_\psi`$
 
@@ -301,16 +335,20 @@ Then
 ```math
 \begin{gathered}
 \mu_n:=\mathbb E Q_\psi=\frac{W}{d+1},
-\end{gathered} \tag{17}
+\end{gathered}
 ```
+
+Equation (17).
 
 ```math
 \begin{gathered}
 \mathbb E Q_\psi^2
 =\frac{(d+6)W^2+2dV}
 {(d+1)(d+2)(d+3)},
-\end{gathered} \tag{18}
+\end{gathered}
 ```
+
+Equation (18).
 
 and
 
@@ -319,8 +357,10 @@ and
 R_n:=\frac{\mathrm{Var}(Q_\psi)}{\mu_n^2}
 =\frac{2d\left[(d+1)V+W^2\right]}
 {(d+2)(d+3)W^2}.
-\quad} \tag{19}
+\quad}
 ```
+
+Equation (19).
 
 #### Proof
 
@@ -330,8 +370,10 @@ The Haar moment identity is
 \begin{gathered}
 \mathbb E\,\psi^{\otimes r}
 =\frac{1}{(d)_r}\sum_{\pi\in S_r}U_\pi,
-\end{gathered} \tag{20}
+\end{gathered}
 ```
+
+Equation (20).
 
 where $`U_\pi`$ permutes the tensor factors. One direct derivation uses the Gaussian representation from the concentration chapter: the complex Gaussian moment identity gives
 $`\mathbb E(gg^*)^{\otimes r}=\sum_{\pi\in S_r}U_\pi`$, while radial independence gives
@@ -342,8 +384,10 @@ For a nonempty $`S`$, $`Z_S`$ is traceless and $`Z_S^2=I`$. The $`r=2`$ instance
 ```math
 \begin{gathered}
 \mathbb E m_S^2=\frac{1}{d+1}.
-\end{gathered} \tag{21}
+\end{gathered}
 ```
+
+Equation (21).
 
 For distinct nonempty $`S,T`$, apply the $`r=4`$ identity to
 $`(Z_S,Z_S,Z_T,Z_T)`$. A permutation with a fixed point contributes zero. Of the three permutations consisting of two transpositions, only the pairing of the two $`Z_S`$ factors and the two $`Z_T`$ factors contributes, giving $`d^2`$. The other two pairings contain $`\mathrm{tr}(Z_SZ_T)=0`$. Each of the six four-cycles contributes $`d`$, because the $`Z`$ strings commute and their total product is $`I`$. Thus
@@ -354,8 +398,10 @@ $`(Z_S,Z_S,Z_T,Z_T)`$. A permutation with a fixed point contributes zero. Of the
 =\frac{d^2+6d}{(d)_4}
 =\frac{d+6}{(d+1)(d+2)(d+3)}
 \qquad(S\ne T).
-\end{gathered} \tag{22}
+\end{gathered}
 ```
+
+Equation (22).
 
 When $`S=T`$, all three pairings contribute $`d^2`$, and the six four-cycles still contribute $`d`$ each. Hence
 
@@ -364,8 +410,10 @@ When $`S=T`$, all three pairings contribute $`d^2`$, and the six four-cycles sti
 \mathbb E m_S^4
 =\frac{3d^2+6d}{(d)_4}
 =\frac{3}{(d+1)(d+3)}.
-\end{gathered} \tag{23}
+\end{gathered}
 ```
+
+Equation (23).
 
 The weights $`w_S=s^{2|S|}`$ obey
 $`\sum_{S\ne\varnothing}w_S=W`$ and
@@ -392,16 +440,20 @@ When $`(1+s^2)^n\geq2`$, equation (19) implies
 R_n
 \leq\frac2d+2\frac{V}{W^2}
 \leq2\cdot2^{-n}+8\kappa_s^n.
-\end{gathered} \tag{24}
+\end{gathered}
 ```
+
+Equation (24).
 
 Indeed, $`W\geq(1+s^2)^n/2`$ and $`V\leq(1+s^4)^n`$. Chebyshev's inequality now gives the explicit lower-tail bound
 
 ```math
 \begin{gathered}
 \Pr\{Q_\psi\lt \mu_n/2\}\leq4R_n.
-\end{gathered} \tag{25}
+\end{gathered}
 ```
+
+Equation (25).
 
 It also proves $`Q_\psi/\mu_n\to1`$ in probability. Since
 
@@ -409,8 +461,10 @@ It also proves $`Q_\psi/\mu_n\to1`$ in probability. Since
 \begin{gathered}
 \frac{\mu_n}{b^n}
 =\frac{d}{d+1}\left[1-(1+s^2)^{-n}\right]\longrightarrow1,
-\end{gathered} \tag{26}
+\end{gathered}
 ```
+
+Equation (26).
 
 the fixed-basis chi-square divergence is $`(1+o(1))b^n`$ with high Haar probability.
 
@@ -431,8 +485,10 @@ Writing $`Q=\chi^2(p\|u)`$, a likelihood-ratio test using $`N`$ independent samp
 ```math
 \begin{gathered}
 N\geq\frac{10}{Q}\log\frac1\varepsilon.
-\end{gathered} \tag{27}
+\end{gathered}
 ```
+
+Equation (27).
 
 #### Proof
 
@@ -450,8 +506,10 @@ H^2(p,u)
 &=\frac1d\sum_x
 \frac{t_x^2}{(\sqrt{1+t_x}+1)^2}\\
 &\geq\frac{Q}{5},
-\end{aligned} \tag{28}
+\end{aligned}
 ```
+
+Equation (28).
 
 because $`(\sqrt{3/2}+1)^2\lt 5`$. The affinity satisfies
 
@@ -460,8 +518,10 @@ because $`(\sqrt{3/2}+1)^2\lt 5`$. The affinity satisfies
 A(p,u):=\sum_x\sqrt{p(x)u(x)}
 =1-\frac{H^2(p,u)}2
 \leq e^{-Q/10}.
-\end{gathered} \tag{29}
+\end{gathered}
 ```
+
+Equation (29).
 
 For $`N`$ samples the affinity is $`A(p,u)^N`$. The likelihood test chooses $`p`$ when $`p^{\otimes N}\geq u^{\otimes N}`$, with any fixed convention on ties. On a region where it makes an error under $`p`$, the density $`p^{\otimes N}`$ is at most $`\sqrt{p^{\otimes N}u^{\otimes N}}`$. On a region where it makes an error under $`u`$, the same statement holds with $`u^{\otimes N}`$. Therefore each conditional error is at most $`A(p,u)^N\leq e^{-NQ/10}`$. This proves (27). $`\square`$
 
@@ -478,8 +538,10 @@ N_{\mathrm{opt}}(\psi,q,\varepsilon)
 \left\lceil
 \frac{20}{\mu_n}\log\frac1\varepsilon
 \right\rceil.
-\quad} \tag{30}
+\quad}
 ```
+
+Equation (30).
 
 The protocol uses the same computational basis on every copy and a classical likelihood test.
 
@@ -508,8 +570,10 @@ the optimal deterministic copy budget satisfies
 \leq N_{\mathrm{opt}}(\psi,q,\varepsilon)
 \leq
 \left\lceil40\,b^{-n}\log\frac1\varepsilon\right\rceil.
-\quad} \tag{31}
+\quad}
 ```
+
+Equation (31).
 
 In particular,
 
@@ -519,8 +583,10 @@ In particular,
 \longrightarrow
 -\log b
 =-\log\!\left(\frac{1+(1-2q)^2}{2}\right)
-\end{gathered} \tag{32}
+\end{gathered}
 ```
+
+Equation (32).
 
 in probability over Haar targets.
 
@@ -533,8 +599,10 @@ All of the following conditions hold for sufficiently large $`n`$ at fixed $`q\i
 \delta_n(q)\leq\frac12,\qquad
 n\left(\frac a{\sqrt b}\right)^n\leq1,\qquad
 (1+s^2)^n\geq4.
-\end{gathered} \tag{33}
+\end{gathered}
 ```
+
+Equation (33).
 
 The first two use $`b\lt 1`$ and $`a/\sqrt b\lt 1`$; the third uses $`s>0`$. The second condition implies $`\delta_n\leq2C_{\mathrm{unif}}n b^{n/2}`$, so Theorem 3 gives the lower bound in (31). For the upper bound, (26), $`d/(d+1)\geq2/3`$, and the third condition give $`\mu_n\geq b^n/2`$. Proposition 6 then gives the upper bound in (31).
 
@@ -558,8 +626,10 @@ A(p_0,u)=
 \longrightarrow
 \mathbb E\sqrt{Y}
 =\frac{\sqrt\pi}{2}\lt 1
-\end{gathered} \tag{34}
+\end{gathered}
 ```
+
+Equation (34).
 
 in probability, by the law of large numbers. The affinity argument in Lemma 5, before its use of (28), gives a constant-copy test for any fixed $`\varepsilon>0`$.
 

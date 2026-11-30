@@ -56,8 +56,10 @@ is sufficient for the following statement. For every $`n\geq1`$ and every prescr
 \boxed{\quad
 \delta_n(q)=C_{\mathrm{unif}}
 \left[n\,b^{n/2}+n^2a^n\right].
-\quad} \tag{1}
+\quad}
 ```
+
+Equation (1).
 
 With probability at least $`1-\exp(-80n^2)`$ over Haar-random $`\psi`$,
 
@@ -66,8 +68,10 @@ With probability at least $`1-\exp(-80n^2)`$ over Haar-random $`\psi`$,
 \sup_{u\in(S^2)^n}
 \left|d\langle\psi|E_s(u)|\psi\rangle-1\right|
 \leq\delta_n(q).
-\quad} \tag{2}
+\quad}
 ```
+
+Equation (2).
 
 The same event gives (2) for every product whose local factors are
 $`F_s(w_j)=(I+s\,w_j\cdot\sigma)/2`$ with $`\|w_j\|_2\leq1`$, and for every convex combination of these products.
@@ -93,8 +97,10 @@ For every integer $`k\geq1`$ and Haar-random unit vector $`\psi`$,
 \left(\mathbb E
 \left|d\langle\psi|A|\psi\rangle\right|^{2k}\right)^{1/(2k)}
 \leq 2\sqrt{k v}+3k\ell.
-\end{gathered} \tag{3}
+\end{gathered}
 ```
+
+Equation (3).
 
 #### Proof
 
@@ -120,8 +126,10 @@ where the $`Y_j`$ are independent mean-one exponential variables; the centering 
 &=\sum_j\left[-t\lambda_j-\log(1-t\lambda_j)\right]\\
 &=\sum_j\sum_{m\geq2}\frac{(t\lambda_j)^m}{m}\\
 &\leq\frac{v t^2}{2(1-|t|\ell)}.
-\end{aligned} \tag{4}
+\end{aligned}
 ```
+
+Equation (4).
 
 Applying Chernoff's inequality to $`X`$ and $`-X`$ yields
 
@@ -129,8 +137,10 @@ Applying Chernoff's inequality to $`X`$ and $`-X`$ yields
 \begin{gathered}
 \Pr\left\{|X|\geq\sqrt{2vx}+\ell x\right\}
 \leq 2e^{-x},\qquad x\geq0.
-\end{gathered} \tag{5}
+\end{gathered}
 ```
+
+Equation (5).
 
 For completeness, when $`v>0`$, the upper-tail bound follows by choosing
 $`t=\sqrt{2x/v}/(1+\ell\sqrt{2x/v})`$ in (4); the lower tail uses the same choice for $`-X`$. If $`v=0`$, then $`A=0`$ and the conclusion is immediate.
@@ -155,8 +165,10 @@ Consequently,
 ```math
 \begin{gathered}
 \|X\|_{2k}\leq2\sqrt{k v}+3k\ell.
-\end{gathered} \tag{6}
+\end{gathered}
 ```
+
+Equation (6).
 
 Finally, set $`r=d\langle\psi|A|\psi\rangle`$. Radial independence gives
 
@@ -166,8 +178,10 @@ X=(G/d)r,
 \qquad
 \mathbb E|X|^{2k}
 =\frac{(d)_{2k}}{d^{2k}}\,\mathbb E|r|^{2k},
-\end{gathered} \tag{7}
+\end{gathered}
 ```
+
+Equation (7).
 
 where $`(d)_m=d(d+1)\cdots(d+m-1)`$. The factor $`(d)_{2k}/d^{2k}`$ is at least one. Thus $`\|r\|_{2k}\leq\|X\|_{2k}`$, proving (3). $`\square`$
 
@@ -181,8 +195,10 @@ For every $`u\in(S^2)^n`$ and integer $`k\geq1`$,
 \leq2\sqrt{k\left(b^n-d^{-1}\right)}
 +3k\left(a^n-d^{-1}\right)
 \leq3\left(\sqrt{k}\,b^{n/2}+k a^n\right).
-\quad} \tag{8}
+\quad}
 ```
+
+Equation (8).
 
 #### Proof
 
@@ -193,8 +209,10 @@ The matrix $`A=E_s(u)-I/d`$ is traceless. Tensor products give
 \mathrm{tr}(E_s(u)^2)=b^n,
 \qquad
 \mathrm{tr}(A^2)=b^n-d^{-1}.
-\end{gathered} \tag{9}
+\end{gathered}
 ```
+
+Equation (9).
 
 The largest and smallest eigenvalues of $`E_s(u)`$ are $`a^n`$ and $`q^n`$. Moreover,
 
@@ -207,8 +225,10 @@ by convexity of $`x\mapsto x^n`$. Hence
 ```math
 \begin{gathered}
 \|E_s(u)-I/d\|_\infty=a^n-d^{-1}.
-\end{gathered} \tag{10}
+\end{gathered}
 ```
+
+Equation (10).
 
 Apply Lemma 2. $`\square`$
 
@@ -238,8 +258,10 @@ The product net has size
 &\leq3n\log(1+8n4^n)\\
 &\leq3n\left(\log9+\log n+2n\log2\right)\\
 &\leq14n^2.
-\end{aligned} \tag{11}
+\end{aligned}
 ```
+
+Equation (11).
 
 The final inequality holds for every $`n\geq1`$, using $`\log n\leq n`$.
 
@@ -264,8 +286,10 @@ Markov's inequality therefore gives
 \Pr\left\{|r_\psi(E)|>\delta_n/2\right\}
 \leq\left(\frac{96}{512}\right)^{64n^2}
 =\left(\frac{3}{16}\right)^{64n^2}.
-\end{gathered} \tag{12}
+\end{gathered}
 ```
+
+Equation (12).
 
 Combining (11) and (12), with no independence assumption between net points, bounds the probability of failure anywhere on the net by
 
@@ -273,8 +297,10 @@ Combining (11) and (12), with no independence assumption between net points, bou
 \begin{gathered}
 \exp\left[-\left(64\log(16/3)-14\right)n^2\right]
 \leq e^{-80n^2}.
-\end{gathered} \tag{13}
+\end{gathered}
 ```
+
+Equation (13).
 
 It remains to extend from the net to all axes. If $`\|u_j-v_j\|_2\leq\eta_n`$ for every site, then
 
@@ -295,8 +321,10 @@ Thus, for every unit vector $`\psi`$,
 \begin{gathered}
 |r_\psi(E_s(u))-r_\psi(E_s(v))|
 \leq\frac{dn\eta_n}{2}=\frac{2^{-n}}8.
-\end{gathered} \tag{14}
+\end{gathered}
 ```
+
+Equation (14).
 
 Because $`b\geq1/2`$,
 
@@ -311,8 +339,10 @@ To obtain the Bloch-ball extension, write a vector $`w`$ of length $`r\leq1`$ as
 ```math
 \begin{gathered}
 F_s(w)=\frac{1+r}{2}F_s(u)+\frac{1-r}{2}F_s(-u).
-\end{gathered} \tag{15}
+\end{gathered}
 ```
+
+Equation (15).
 
 Taking tensor products expresses every Bloch-ball product as a convex combination of sphere products. The map $`E\mapsto r_\psi(E)`$ is affine on trace-one matrices, so its absolute value remains at most $`\delta_n`$ under this convexification. A further convex combination has the same property. This completes the proof of Theorem 1. $`\square`$
 
@@ -333,8 +363,10 @@ Its trace is $`2^{n-|J|}`$. Its trace-one normalization is therefore
 \overline H_J=
 \bigotimes_{j\in J}F_s(u_j)
 \otimes\bigotimes_{j\notin J}\frac I2.
-\end{gathered} \tag{16}
+\end{gathered}
 ```
+
+Equation (16).
 
 The unread sites in (16) have zero Bloch vector and are covered by (15). On the event in Theorem 1,
 
@@ -346,8 +378,10 @@ The unread sites in (16) have zero Bloch vector and are covered by (15). On the 
 \right|
 =\left|d\mathrm{tr}(\psi\overline H_J)-1\right|
 \leq\delta_n.
-\end{gathered} \tag{17}
+\end{gathered}
 ```
+
+Equation (17).
 
 This includes the empty record, whose likelihood ratio is exactly one. The bound remains valid when the subset, axes, and reported branch were selected using the target and all earlier classical records. The theorem controls all such normalized effects simultaneously.
 
@@ -365,8 +399,10 @@ a^2\lt b,
 =C_{\mathrm{unif}}\,n b^{n/2}
 \left[1+n\left(\frac a{\sqrt b}\right)^n\right]
 =C_{\mathrm{unif}}\,n b^{n/2}(1+o(1)).
-\end{gathered} \tag{18}
+\end{gathered}
 ```
+
+Equation (18).
 
 Discarding the second term is an asymptotic step, not part of Theorem 1.
 
@@ -379,8 +415,10 @@ Second, for any prescribed sequence $`q=q_n\in[0,1/2]`$,
 &\leq2C_{\mathrm{unif}}n^2
 \exp[-nq_n(1-q_n)]\\
 &\leq2C_{\mathrm{unif}}n^2\exp[-nq_n/2].
-\end{aligned} \tag{19}
+\end{aligned}
 ```
+
+Equation (19).
 
 Here $`a_n^2\leq b_n`$, $`1-x\leq e^{-x}`$, and $`q_n\leq1/2`$ were used. In particular, if $`nq_n/\log n\to\infty`$, then $`\delta_n`$ is smaller than every inverse polynomial. This conclusion retains both Bernstein terms and does not require fixed positive noise.
 

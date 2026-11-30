@@ -28,8 +28,9 @@ We use the following **additive trace-norm convention**:
 M_t(\mathrm{Haar})
 =\frac{\Pi_{\mathrm{sym}}^{(t)}}{\binom{d+t-1}{t}}.
 \end{gathered}
-\tag{1}
 ```
+
+Equation (1).
 
 There is no factor $`1/2`$ in (1). Partial trace shows that the same error bound holds at every order $`j\le t`$. In particular, for any operator $`A`$ on $`j`$ copies,
 
@@ -41,8 +42,9 @@ There is no factor $`1/2`$ in (1). Partial trace shows that the same error bound
 \right|
 \le \epsilon\|A\|_\infty.
 \end{gathered}
-\tag{2}
 ```
+
+Equation (2).
 
 **Theorem 1 — binary sample law for approximate designs.** There are universal sufficiently large constants $`\kappa,K`$ such that the following holds. Let
 
@@ -51,8 +53,9 @@ There is no factor $`1/2`$ in (1). Partial trace shows that the same error bound
 t_n=2\lceil\kappa n^2\rceil,\qquad
 \epsilon_n\le e^{-K n^3},
 \end{gathered}
-\tag{3}
 ```
+
+Equation (3).
 
 and suppose $`\nu_n`$ satisfies (1) with these parameters. For every fixed $`q\in(0,1/2)`$ and all sufficiently large $`n`$, with probability at least $`1-C_qe^{-c_qn}`$ over the target $`\psi\sim\nu_n`$, the optimal deterministic copy budget for distinguishing $`\psi`$ from $`\tau`$, with each error at most $`1/3`$, obeys
 
@@ -61,8 +64,9 @@ and suppose $`\nu_n`$ satisfies (1) with these parameters. For every fixed $`q\i
 \frac{c_q}{n^2}\,b^{-n}
 \ \le\ N^*(\psi,q)\ \le\ C_q b^{-n}.
 \end{gathered}
-\tag{4}
 ```
+
+Equation (4).
 
 The measurement architecture, including arbitrary target-dependent axes, classical feedforward and interleaving of independent copies, is the one in [Model and results](model-and-results.md) and [Binary sample law](binary-sample-law.md). Thus
 
@@ -78,8 +82,9 @@ The constants in [Uniform concentration](uniform-concentration.md) permit the co
 \begin{gathered}
 \kappa=32,\qquad K=160.
 \end{gathered}
-\tag{5}
 ```
+
+Equation (5).
 
 These constants are deliberately conservative. They specify one sufficient design accuracy, rather than a necessary design order or an optimized circuit depth.
 
@@ -93,8 +98,9 @@ E=\bigotimes_{j=1}^n\frac{I+s\,u_j\cdot\sigma}{2},
 \qquad
 r_E(\psi)=d\,\mathrm{tr}(\psi E)-1.
 \end{gathered}
-\tag{6}
 ```
+
+Equation (6).
 
 Every factor has trace one. The spectral and purity bounds are
 
@@ -103,8 +109,9 @@ Every factor has trace one. The spectral and purity bounds are
 \mathrm{tr}(E^2)\le b^n,\qquad
 q^n I\le E\le a^n I.
 \end{gathered}
-\tag{7}
 ```
+
+Equation (7).
 
 For $`A=E-I/d`$ and $`B=dE-I=dA`$, these imply
 
@@ -114,8 +121,9 @@ For $`A=E-I/d`$ and $`B=dE-I=dA`$, these imply
 \|A\|_\infty\le a^n-\frac1d,\qquad
 \|B\|_\infty\le d a^n.
 \end{gathered}
-\tag{8}
 ```
+
+Equation (8).
 
 The second inequality follows because
 $`a^n+q^n\ge 2/d`$, so the possible negative eigenvalue deviation is no larger than the positive bound.
@@ -130,8 +138,9 @@ The Haar moment estimate proved in [Uniform concentration](uniform-concentration
 +3m\left(a^n-\frac1d\right)
 \le 3\left(\sqrt m\,b^{n/2}+m a^n\right).
 \end{gathered}
-\tag{9}
 ```
+
+Equation (9).
 
 Its mechanism is elementary: write a complex Gaussian vector as $`g=\sqrt G\,|\psi\rangle`$, with $`G=\|g\|^2`$ independent of the Haar direction. The centered quadratic form $`g^\dagger A g`$ is a weighted sum of independent centered exponential variables. A Bernstein moment bound applies, and
 
@@ -141,8 +150,9 @@ Its mechanism is elementary: write a complex Gaussian vector as $`g=\sqrt G\,|\p
 =\frac{d^{2m}}{d(d+1)\cdots(d+2m-1)}
 \,\mathbb E(g^\dagger A g)^{2m}.
 \end{gathered}
-\tag{10}
 ```
+
+Equation (10).
 
 The prefactor is at most one. This avoids a separate random-normalization error.
 
@@ -156,8 +166,9 @@ Because $`r_E^{2m}=\mathrm{tr}(B^{\otimes 2m}\psi^{\otimes 2m})`$, the approxima
 +\epsilon(d a^n)^{2m},
 \qquad 2m\le t.
 \end{gathered}
-\tag{11}
 ```
+
+Equation (11).
 
 This is the entire additional approximation cost. In particular, one cannot transfer an exponentially small relative-fluctuation claim using a dimension-independent design error without checking (11).
 
@@ -177,8 +188,9 @@ The volume argument used for the Haar sphere net also bounds this ball net by $`
 \le \frac{dn h_n}{2}
 =\frac{1}{8d}
 \end{gathered}
-\tag{12}
 ```
+
+Equation (12).
 
 for a nearest net point $`E'`$. Set
 
@@ -187,8 +199,9 @@ for a nearest net point $`E'`$. Set
 m=32n^2,\qquad
 \delta_n=1024\left[n b^{n/2}+n^2 a^n\right].
 \end{gathered}
-\tag{13}
 ```
+
+Equation (13).
 
 The moment bound in (9), divided by $`\delta_n/2`$, is at most $`3/16`$. Markov's inequality, (11), and a union bound therefore give
 
@@ -203,8 +216,9 @@ e^{14n^2}
 \left(\frac{2da^n}{\delta_n}\right)^{64n^2}
 \right].
 \end{aligned}
-\tag{14}
 ```
+
+Equation (14).
 
 The extension error in (12) is smaller than $`\delta_n/2`$. Also,
 $`2da^n/\delta_n\le d`$. Hence the first term in (14) is at most $`e^{-80n^2}`$, while $`\epsilon\le e^{-160n^3}`$ makes the second term at most
@@ -215,8 +229,9 @@ $`2da^n/\delta_n\le d`$. Hence the first term in (14) is at most $`e^{-80n^2}`$,
 14n^2-(160-64\log 2)n^3
 \right]\le e^{-80n^2}.
 \end{gathered}
-\tag{15}
 ```
+
+Equation (15).
 
 Here and below unmarked logarithms are natural. We have proved
 
@@ -226,8 +241,9 @@ Here and below unmarked logarithms are natural. We have proved
 \sup_E|d\,\mathrm{tr}(\psi E)-1|\gt \delta_n
 \right\}\le 2e^{-80n^2}.
 \end{gathered}
-\tag{16}
 ```
+
+Equation (16).
 
 For fixed $`q\gt 0`$, $`a/\sqrt b\lt 1`$, so
 $`\delta_n=O_q(n b^{n/2})`$. The uniform event in (16) is therefore exactly the input needed by the adaptive transcript argument. That argument gives
@@ -251,8 +267,9 @@ Q(\psi)=\chi^2(P_\psi\|U)
 =\sum_{\varnothing\ne S\subseteq[n]}
 s^{2|S|}\,[\mathrm{tr}(\psi Z_S)]^2.
 \end{gathered}
-\tag{17}
 ```
+
+Equation (17).
 
 Define
 
@@ -262,8 +279,9 @@ W=(1+s^2)^n-1,\qquad
 V=(1+s^4)^n-1,\qquad
 \mu=\frac{W}{d+1}.
 \end{gathered}
-\tag{18}
 ```
+
+Equation (18).
 
 The exact Haar calculation in [Binary sample law](binary-sample-law.md) gives
 
@@ -274,8 +292,9 @@ v_n:=\frac{\mathrm{Var}_{\mathrm{Haar}}Q}{\mu^2}
 =
 \frac{2d[(d+1)V+W^2]}{(d+2)(d+3)W^2}.
 \end{gathered}
-\tag{19}
 ```
+
+Equation (19).
 
 To transfer both moments, write
 
@@ -295,8 +314,9 @@ $`\|C\|_\infty\le W`$. Equation (2) therefore yields
 \left|\mathbb E_\nu Q^2-\mathbb E_{\mathrm{Haar}}Q^2\right|
 \le\epsilon W^2.
 \end{gathered}
-\tag{20}
 ```
+
+Equation (20).
 
 Centering at the Haar mean, rather than at an unknown design mean, gives the useful explicit bound
 
@@ -306,8 +326,9 @@ Centering at the Haar mean, rather than at an unknown design mean, gives the use
 \le
 4v_n+4\epsilon(d+1)(d+3).
 \end{gathered}
-\tag{21}
 ```
+
+Equation (21).
 
 For fixed $`0\lt s\lt 1`$,
 
@@ -318,8 +339,9 @@ v_n=O_q\!\left[
 \left(\frac{1+s^4}{(1+s^2)^2}\right)^n+2^{-n}
 \right].
 \end{gathered}
-\tag{22}
 ```
+
+Equation (22).
 
 Moreover $`\mu=(1+o(1))b^n`$. The approximation term in (21) is negligible at the accuracy in (3).
 
@@ -341,8 +363,9 @@ H^2(P_\psi,U)
 \frac{Q}{(1+\sqrt{3/2})^2}
 =\Omega_q(b^n).
 \end{gathered}
-\tag{23}
 ```
+
+Equation (23).
 
 The Bhattacharyya affinity of $`N`$ independent records is
 
@@ -372,8 +395,9 @@ Brandão, Harrow, and Horodecki (BHH) use a stronger relative completely-positiv
 \preceq_{\mathrm{CP}}
 (1+\eta)\mathcal T_{\mathrm{Haar},t}.
 \end{gathered}
-\tag{24}
 ```
+
+Equation (24).
 
 Their Lemma 3 gives
 $`\|\mathcal T_{\mu,t}-\mathcal T_{\mathrm{Haar},t}\|_\diamond\le2\eta`$.
@@ -390,8 +414,9 @@ t^{\,5+3.1/\log 2}
 \bigl[2nt\log2+\log(1/\eta)\bigr]
 \Big\rceil,
 \end{aligned}
-\tag{25}
 ```
+
+Equation (25).
 
 where the displayed integer can be used as the construction length. Equivalently, a circuit of this length suffices; no optimality of the bound is asserted.
 
@@ -406,8 +431,9 @@ t^{\,5+3.1/\log2}
 [nt+\log(1/\eta)]
 \right)
 \end{gathered}
-\tag{26}
 ```
+
+Equation (26).
 
 nearest-neighbor gates. The implicit constant depends on the fixed gate alphabet; BHH does not give a numerical value for that gate-set-dependent constant. A circuit is sampled by choosing a neighboring pair and a gate from $`\mathcal G`$ at each step.
 
@@ -417,8 +443,9 @@ Choose $`t=64n^2`$ and $`\eta=\tfrac14e^{-160n^3}`$. Since $`5+3.1/\log2\lt 9.5`
 \begin{gathered}
 G=O_{\mathcal G}(n^{23}\log^2 n).
 \end{gathered}
-\tag{27}
 ```
+
+Equation (27).
 
 The construction therefore uses a polynomial number of gates and bits in its classical gate-list description. Exact uniform selection of locations and gate labels uses a polynomial expected number of fair random bits, for example by rejection sampling. This is an asymptotic existence construction with a large polynomial; it is not a shallow-circuit claim. The finite alphabet permits exact specification of the ideal logical circuit without listing exponentially many target amplitudes.
 
@@ -439,8 +466,9 @@ Telescoping tensor powers and then averaging the coupled circuit ensembles yield
 \|M_t(\nu)-M_t(\widetilde\nu)\|_1
 \le 2tG\zeta.
 \end{gathered}
-\tag{28}
 ```
+
+Equation (28).
 
 If the ideal ensemble has moment error at most $`\epsilon/2`$, choosing
 
@@ -448,8 +476,9 @@ If the ideal ensemble has moment error at most $`\epsilon/2`$, choosing
 \begin{gathered}
 \zeta\le\frac{\epsilon}{4tG}
 \end{gathered}
-\tag{29}
 ```
+
+Equation (29).
 
 preserves the total error $`\epsilon`$. At $`\epsilon=e^{-160n^3}`$, this requires $`O(n^3+\log(tG))`$ bits of precision per constant-size matrix entry. The required numerical description is polynomial in length. Equation (29) is a sufficient synthesis or representation error budget, not a claim of tolerance to physical gate noise. The finite-alphabet construction in (26) is the cleaner ideal-gate statement.
 
@@ -471,8 +500,9 @@ Measure just the first qubit in the computational basis through its BSC detector
 \Pr(0\mid\psi)=1-q,\qquad
 \Pr(0\mid\tau)=\frac12.
 \end{gathered}
-\tag{30}
 ```
+
+Equation (30).
 
 The gap is $`s/2`$, independent of $`n`$. Thresholding the empirical zero frequency halfway between these probabilities gives, by Hoeffding's inequality, each error at most
 
@@ -480,8 +510,9 @@ The gap is $`s/2`$, independent of $`n`$. Thresholding the empirical zero freque
 \begin{gathered}
 \exp(-Ns^2/8).
 \end{gathered}
-\tag{31}
 ```
+
+Equation (31).
 
 Thus
 
@@ -489,8 +520,9 @@ Thus
 \begin{gathered}
 N\ge\left\lceil\frac{8}{s^2}\log\frac1\alpha\right\rceil
 \end{gathered}
-\tag{32}
 ```
+
+Equation (32).
 
 suffices for each error at most $`\alpha`$. For fixed $`q\lt 1/2`$ and constant $`\alpha`$, this is constant copy complexity with $`G`$ coherent inverse gates and one detector report per copy. In an inverse-closed gate alphabet, reversing the gate list implements $`U^\dagger`$ with the same gate count.
 

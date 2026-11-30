@@ -14,6 +14,7 @@ from urllib.parse import unquote
 
 import numpy as np
 
+from correlated_checks import run_checks as run_correlated_checks
 from core_checks import run_checks as run_core_checks
 from fidelity_checks import run_checks as run_fidelity_checks
 
@@ -63,6 +64,7 @@ def main():
         "checked_at_utc": datetime.now(timezone.utc).isoformat(),
         "environment": {"python": platform.python_version(), "numpy": np.__version__},
         "core": run_core_checks(),
+        "correlated_readout": run_correlated_checks(),
         "fidelity": run_fidelity_checks(),
         "input_sha256": input_hashes(),
         "scope": "Finite formula, instrument and score checks. Analytical proofs establish the asymptotic claims.",
@@ -78,6 +80,7 @@ def main():
         "max_mean_standard_errors": report["core"]["max_mean_standard_errors"],
         "max_adaptive_probability_error": report["core"]["maximum_adaptive_probability_error"],
         "max_interleaved_kl_error": report["core"]["maximum_interleaved_kl_error"],
+        "max_correlated_readout_error": report["correlated_readout"]["maximum_identity_error"],
         "fidelity_passed": report["fidelity"]["passed"],
         "navigation": report["navigation"],
     }, indent=2))
