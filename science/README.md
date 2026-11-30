@@ -7,9 +7,10 @@ Read the account in this order:
 1. [Model and results](model-and-results.md): promises, allowed measurement strategies, charged resources and the result map.
 2. [Uniform concentration](uniform-concentration.md): normalized Gaussian moments, a product-effect net, partial records and a finite-size bound uniform in the noise strength.
 3. [Binary sample law](binary-sample-law.md): arbitrary classical feedback and interleaving, the full-transcript hybrid proof, exact Haar moments and the matching fixed-basis test.
-4. [Fidelity certification](fidelity-certification.md): the ideal conditional-fidelity observable, known detector-channel inversion, exact-target and robust promises, and the polynomial noise threshold.
-5. [Circuit targets](circuit-targets.md): quantitative approximate-design transfer, polynomial preparation cost and supplied inverse control.
-6. [Acquisition and control](acquisition-and-control.md): separable measurements after local depolarization, the global typical-error-span test and resources that change the measurement architecture.
+4. [Correlated readout](correlated-readout.md) derives the centered collision law for calibrated additive within-copy errors.
+5. [Fidelity certification](fidelity-certification.md): the ideal conditional-fidelity observable, known detector-channel inversion, exact-target and robust promises, and the polynomial noise threshold.
+6. [Circuit targets](circuit-targets.md): quantitative approximate-design transfer, polynomial preparation cost and supplied inverse control.
+7. [Acquisition and control](acquisition-and-control.md): separable measurements after local depolarization, the global typical-error-span test and resources that change the measurement architecture.
 
 For a second experiment with the same detector, see [noisy shallow-circuit return tests](noisy-readout-sister.md). The state-copy result and the circuit result charge different access to the quantum system.
 

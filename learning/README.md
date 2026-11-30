@@ -69,6 +69,8 @@ Each summand is controlled by the single-copy uniform estimate. Thus the total s
 
 A fixed computational basis and a likelihood test achieve the same exponential rate. The achievability proof needs more than the mean signal: exact fourth moments show that a typical target has enough signal, and a Hellinger bound turns it into a test with both errors controlled. This is the M19–M22 route. The number of copies is optimized while classical likelihood computation remains unrestricted.
 
+The [correlated-detector extension](../science/correlated-readout.md) keeps the same copy budget. Suppose a fair coin determines whether to flip all bits together. Each reported bit is fair, but pair parities retain their ideal values. Independent fair flips erase those parities. To carry the adaptive converse over, fill in unused sites after a decision and factor each full branch by copy. The fixed-basis proof then controls the chance that the surviving signal is too small, even when it lies in a single parity.
+
 ## 5. Separate binary recognition from fidelity certification
 
 The binary experiment promises either the target or one specific alternative. Fidelity certification must also reject arbitrary states whose overlap with the target is too small. In this repository the fidelity convention for a pure target is
@@ -96,7 +98,7 @@ M30 integrates the result, attribution, evidence and limits. The common route en
 | Purpose | Route |
 |---|---|
 | Build the full conceptual picture | This introduction → [milestones](MILESTONES.md) → [Watrous bridge](WATROUS_BRIDGE.md) alongside the relevant science |
-| Check the main theorem | [Model and claims](../science/model-and-results.md) → [uniform bound](../science/uniform-concentration.md) → [binary sample law](../science/binary-sample-law.md) |
+| Check the main theorem | [Model and claims](../science/model-and-results.md) → [uniform bound](../science/uniform-concentration.md) → [binary sample law](../science/binary-sample-law.md) → [correlated readout](../science/correlated-readout.md) |
 | Examine full certification | [Fidelity task and proof](../science/fidelity-certification.md) → [attribution](../references/RELATED_WORK.md) |
 | Reproduce finite identities | [Verification guide](../verification/README.md) → [checking implementation](../code/README.md) |
 

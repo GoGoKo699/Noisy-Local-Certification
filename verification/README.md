@@ -17,7 +17,7 @@ A successful run exits with status zero and prints `"status": "pass"`, the large
 python code/verify.py --output /tmp/noisy-local-verification.json
 ```
 
-The [implementation guide](../code/README.md) describes the independent constructions, system sizes and tolerances. The checks cover exact Haar moment formulas, physical adaptive instruments, interleaved transcript hybrids, and the unbiased noise-inverted fidelity score. They include conditional zero branches and a product target with zero ideal verification gap. Numerical agreement does not establish the asymptotic theorems or the literature comparison.
+The [implementation guide](../code/README.md) describes the independent constructions, system sizes and tolerances. The checks cover exact Haar moment formulas, physical adaptive instruments, interleaved transcript hybrids under independent and correlated errors, correlated-law convolution and Fourier identities, and the unbiased noise-inverted fidelity score. They include conditional zero branches and a product target with zero ideal verification gap. Numerical agreement does not establish the asymptotic theorems or the literature comparison.
 
 ## Rendered mathematics
 

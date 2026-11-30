@@ -42,6 +42,7 @@ The normalized product effect has purity $`b^n`$ and largest eigenvalue $`a^n`$.
 | Uniform likelihood theorem | For every prescribed $`q`$, one Haar event controls all noisy product effects, their partial-record versions and convex mixtures. Failure probability is at most $`e^{-80n^2}`$. | [Uniform concentration](uniform-concentration.md) |
 | Adaptive binary converse | Every permitted strategy, including interleaved copies and bounded stopping, satisfies a transcript relative-entropy bound proportional to $`N\delta_n^2`$. | [Binary sample law](binary-sample-law.md) |
 | Matching binary rate | At fixed $`0\lt q\lt 1/2`$, the optimal copy count has exponential rate $`-\log b`$. A fixed basis and classical likelihood test attain that rate. | [Binary sample law](binary-sample-law.md) |
+| Correlated binary report law | For a known additive error vector drawn independently per copy, the reciprocal centered collision probability gives the optimal copy cost up to polynomial factors. | [Correlated readout](correlated-readout.md) |
 | Full fidelity threshold | Exact-target completeness and constant bad-state infidelity admit polynomial copies precisely at the scale $`nq_n=O(\log n)`$ for Haar-typical targets. Robust completeness has an explicit gap-dependent tolerance. | [Fidelity certification](fidelity-certification.md) |
 | Polynomial-size target preparation | Suitable approximate state designs transfer the binary law; finite universal gate sets give polynomial-size preparation circuits. | [Circuit targets](circuit-targets.md) |
 | Acquisition and coherent control | A depolarizing acquisition layer gives copywise separable-measurement hardness, with a global typical-error-span comparison in an explicit entropy regime. Additional local redundancy or coherent inversion changes the resource model. | [Acquisition and control](acquisition-and-control.md) |
@@ -74,6 +75,10 @@ Consequently,
 ```
 
 in probability. This expression specifies the exponential rate, not a matched polynomial prefactor. The upper and lower bounds hold on the intersection of their separately quantified target events. The lower-bound event has failure at most $`e^{-80n^2}`$; the fourth-moment event used for the upper bound has failure exponentially small in $`n`$ at fixed $`q`$.
+
+### Correlated reporting
+
+A separate binary theorem permits arbitrary correlations in the additive error vector within each copy. At the same per-site error rate of one half, an independent detector erases all signal, a symmetric Markov detector leaves an exponentially small signal, and a common flip leaves enough signal for polynomial copy complexity. [Model, proof, and examples](correlated-readout.md)
 
 ### Full fidelity certification
 

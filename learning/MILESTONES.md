@@ -13,7 +13,7 @@ The map allocates **12 milestones to background/preliminaries** and **18 to narr
 | Background/preliminaries | M01–M12 | A state and one detector report → a multipartite adaptive experiment → its statistical task and quantifiers |
 | Narrative/innovation | M13–M30 | One-effect concentration → a converse for every allowed transcript → matching binary performance → certification and architecture comparisons |
 
-Dependencies listed in an entry are earlier milestones whose ideas it uses. They identify the scientific connections, not a learner's status. M12 synthesizes the background; M22 integrates the binary proof; M30 integrates the full project. The later branches remain connected: M23–M25 treat composite fidelity certification, M26–M27 treat preparation and coherent access, and M28–M29 locate the noise and redundancy resources.
+Dependencies listed in an entry are earlier milestones whose ideas it uses. They identify the scientific connections, not a learner's status. M12 synthesizes the background; M22 integrates the binary proof and its correlated-detector extension; M30 integrates the full project. The later branches remain connected: M23–M25 treat composite fidelity certification, M26–M27 treat preparation and coherent access, and M28–M29 locate the noise and redundancy resources.
 
 All source pointers distinguish textbook foundations from the canonical project derivation. A Watrous pointer does not attribute this project's noisy-product or adaptive-transcript theorem to the textbook. Imported research ingredients and their precise scope remain in the linked science pages and [related-work account](../references/RELATED_WORK.md).
 
@@ -144,10 +144,10 @@ All source pointers distinguish textbook foundations from the canonical project 
 ### M16 — A complete transcript fixes every local effect
 
 - **Central question:** What factorization survives when copies and measurement choices are interleaved?
-- **Understanding target:** Explain why fixing the random seed and terminal reported path fixes all selected sites and axes. Factor the corresponding effect by input copy, sum inaccessible true outcomes correctly and include unread sites and unused copies through identity effects.
+- **Understanding target:** Explain why fixing the random seed and terminal reported path fixes all selected sites and axes. Factor the effect by input copy. With independent errors, unread sites contribute identity factors. With correlated errors, complete the record after the decision and show that each copy's effect has the calibrated error spectrum.
 - **Dependencies and story role:** Uses M06 and M15. Converts adaptive physical operations into the algebraic object required by the converse.
 - **Conceptual connection:** Feedback can correlate the observed records, yet each fixed branch still has a product effect on the independent input copies. The proof does not assume independent recorded transcripts.
-- **Source pointers:** Watrous [§§2.1.2, 2.3.2][W2]; project [binary Lemma 1](../science/binary-sample-law.md#lemma-1-product-effects-for-a-complete-recorded-transcript).
+- **Source pointers:** Watrous [§§2.1.2, 2.3.2][W2]; project [binary Lemma 1](../science/binary-sample-law.md#lemma-1-product-effects-for-a-complete-recorded-transcript) and [correlated full branches](../science/correlated-readout.md#complete-transcripts-with-correlated-reports).
 
 ### M17 — Normalized hybrids and relative-entropy accumulation
 
@@ -175,11 +175,11 @@ All source pointers distinguish textbook foundations from the canonical project 
 
 ### M20 — From an average collision scale to typical signal
 
-- **Central question:** Why does a typical target retain enough fixed-basis signal, rather than merely a nonzero ensemble average?
-- **Understanding target:** Identify the roles of the second and fourth Haar moments in the exact mean and variance of chi-square divergence. Explain how, at fixed $`0\lt q\lt 1/2`$, the relative-variance bound shows that the signal has scale $`b^n`$ with high target probability.
-- **Dependencies and story role:** Uses M10 and M19. Establishes the typical lower bound on signal needed for achievability.
+- **Central question:** What guarantees a detectable fixed-basis signal, including when the detector leaves only one parity?
+- **Understanding target:** Identify the roles of the second and fourth Haar moments in the exact mean and variance of chi-square divergence. Explain how, at fixed $`0\lt q\lt 1/2`$, the relative-variance bound shows that the signal has scale $`b^n`$ with high target probability. For a general joint error law, use the lower-tail bound on a single Pauli expectation to show why an arbitrary weighted sum of their squares is typically detectable.
+- **Dependencies and story role:** Uses M10 and M19. Follow the fourth-moment argument for independent flips and the beta-distribution small-ball argument for arbitrary additive errors.
 - **Conceptual connection:** An average signal alone could be dominated by rare targets. The fourth-moment calculation controls that possibility and complements the uniform upper control on individual likelihood deviations.
-- **Source pointers:** Watrous [§§7.1.1, 7.2.1, Lemma 7.24][W7]; project [binary Lemma 4 and its consequences](../science/binary-sample-law.md#3-fixed-basis-statistics-and-exact-haar-moments), with [collision-scale attribution](../references/RELATED_WORK.md#2-fixed-noisy-measurements-already-exhibit-the-same-collision-scale).
+- **Source pointers:** Watrous [§§7.1.1, 7.2.1, Lemma 7.24][W7]; project [binary Lemma 4 and its consequences](../science/binary-sample-law.md#3-fixed-basis-statistics-and-exact-haar-moments), with [collision-scale attribution](../references/RELATED_WORK.md#2-fixed-noisy-measurements-already-exhibit-the-same-collision-scale) and the [small-ball argument](../science/correlated-readout.md#a-fixed-basis-test-and-a-small-ball-bound).
 
 ### M21 — A likelihood test at the reciprocal signal scale
 
@@ -192,10 +192,10 @@ All source pointers distinguish textbook foundations from the canonical project 
 ### M22 — The optimal binary exponential rate
 
 - **Central question:** What exactly matches when the converse and the fixed-basis test are combined?
-- **Understanding target:** Derive the rate $`-\log b`$ at fixed $`0\lt q\lt 1/2`$ from the two bounds on their common typical-target event. Distinguish the matched exponential rate from the unmatched polynomial prefactor, and explain why the noiseless and fully random-report endpoints require separate statements.
+- **Understanding target:** Derive the rate $`-\log b`$ at fixed $`0\lt q\lt 1/2`$ from the two bounds on their common typical-target event. Distinguish the matched exponential rate from the unmatched polynomial prefactor, and compare independent fair flips with the Markov and common-flip detectors that have the same marginal error rate.
 - **Dependencies and story role:** Integrates M13–M21 around the binary task specified in M12.
 - **Conceptual connection:** A highly adaptive strategy and a fixed basis have the same leading exponential copy cost in this model. This conclusion is limited to the binary promise and does not identify a full-fidelity exponent.
-- **Source pointers:** Watrous [§3.1.1][W3] and [§7.2.1][W7]; project [binary Theorem 7](../science/binary-sample-law.md#theorem-7-binary-sample-law) and [§6](../science/binary-sample-law.md#6-endpoints-and-certification-scope).
+- **Source pointers:** Watrous [§3.1.1][W3] and [§7.2.1][W7]; project [binary Theorem 7](../science/binary-sample-law.md#theorem-7-binary-sample-law) and [§6](../science/binary-sample-law.md#6-endpoints-and-certification-scope), plus the [correlated detector examples](../science/correlated-readout.md#detectors-with-the-same-local-error-rates).
 
 ### M23 — An observable that separates fidelity promises
 

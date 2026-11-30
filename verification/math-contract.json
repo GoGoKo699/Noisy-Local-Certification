@@ -72,6 +72,37 @@
       "index": 48,
       "source_sha256": "d0eb9ab857770771f977e05f49f9ae8064abccc265e869c416c1cafe86c4ab46",
       "expected_text": "\n  \n    \n      \n        (13)\n      \n      \n        h\n        (\n        q\n        )\n        =\n        \n          H\n          4\n        \n        (\n        p\n        )\n        =\n        −\n        \n          ∑\n          \n            ℓ\n            =\n            0\n          \n          3\n        \n        \n          p\n          ℓ\n        \n        \n          log\n          2\n        \n        ⁡\n        \n          p\n          ℓ\n        \n        .\n      \n    \n  \n"
+    },
+    {
+      "path": "science/correlated-readout.md",
+      "index": 7,
+      "source_sha256": "81a317203a4764a4261d7608678d19bd95a91ded653d1ccaa7d636a18ae09358",
+      "required_text": [
+        "V",
+        "μ",
+        "∑"
+      ]
+    },
+    {
+      "path": "science/correlated-readout.md",
+      "index": 11,
+      "source_sha256": "6c9763c9623f1dadf3172668c13b5aae0b3de0e394f1258d22fe93fd506172fa",
+      "required_text": [
+        "V",
+        "μ",
+        "opt",
+        "≤"
+      ]
+    },
+    {
+      "path": "science/correlated-readout.md",
+      "index": 96,
+      "source_sha256": "f782a374697fd6313e0ee991f54b46b0c4828eacb5586cc1c54a9116808f02f2",
+      "required_text": [
+        "V",
+        "μ",
+        "η"
+      ]
     }
   ]
 }

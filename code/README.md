@@ -16,14 +16,16 @@ The command writes [results/verification.json](../results/verification.json), pr
 | Haar chi-square moments | Direct bit-flip convolution of sampled Haar probabilities versus the exact mean and variance formulas | Ten cases with $n=2,4,6,8,10$ and $q=0.1,0.25$; Monte Carlo is a diagnostic, not a concentration proof |
 | Adaptive noisy effects | Density-matrix measurement, noisy report and destructive partial trace versus the tensor-product leaf effect | Twelve trees, $n=2,3,4,5$, with outcome-dependent axes |
 | Interleaved hybrids | Physical instruments on all input copies versus by-copy likelihood products and the sum of single-replacement relative entropies | Two and three copies of two-qubit targets, adaptive qubit order, interleaving and outcome-dependent stopping |
+| Correlated detector errors | Sequential destructive measurement with independently sampled joint vectors versus the full-branch spectrum and hybrid relative entropy. Direct convolution versus Walsh identities for uniform, common-flip, Markov and single-parity laws. | Two interleaved copies of a two-qubit target and classical laws at widths 2, 4 and 8 |
 | Fidelity score inversion | Physical noisy POVM probabilities versus the classical bit-flip channel and its inverse-score expectation | All Pauli settings and outcomes for $n=2,3,4$ at four noise values |
 | Ideal verification observable | Exact averaged score operator, conditional-state formula, target eigenspace and restricted spectral gap | Haar targets, zero-probability target branches and a generic product target with zero gap |
 | Navigation | Relative Markdown file links versus the source tree | File destinations; actual hosted rendering is a separate inspection |
 
-The two numerical modules can also be run independently:
+Each numerical module can also be run independently:
 
 ```bash
 python code/core_checks.py
+python code/correlated_checks.py
 python code/fidelity_checks.py
 ```
 

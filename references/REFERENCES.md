@@ -12,9 +12,15 @@ Used locations: Section VII, Eq. (33), Theorem 5, Appendix A Eq. (A2), and Appen
 
 Filip B. Maciejewski, Zbigniew Puchała and Michał Oszmaniec, **Operational Quantum Average-Case Distances**, Quantum **7**, 1106 (2023). [Version of record and bibliographic data](https://quantum-journal.org/papers/q-2023-09-11-1106/); [full paper](https://quantum-journal.org/papers/q-2023-09-11-1106/pdf/); [arXiv:2112.14283v5](https://arxiv.org/abs/2112.14283v5).
 
-The same authors, **Exploring Quantum Average-Case Distances: proofs, properties, and examples**, [arXiv:2112.14284v6](https://arxiv.org/html/2112.14284v6), 1 March 2023.
+The same authors, **Exploring Quantum Average-Case Distances: proofs, properties, and examples**, [arXiv:2112.14284v6](https://arxiv.org/pdf/2112.14284v6), 1 March 2023.
 
-Used locations: the operational paper's Theorem 2 and Examples 2 and 6; companion Example 10, Eq. (132). The fixed noisy-product collision factor and average readout suppression are inherited. The exact companion formula is used instead of relying on a simplified exponential estimate.
+Used locations: the operational paper's Theorem 2 and Examples 2 and 6; companion Lemmas 26–27 and Example 10, Eq. (132). The fixed noisy-product collision factor and average readout suppression are inherited. The exact companion formula is used instead of relying on a simplified exponential estimate.
+
+## Correlated readout characterization
+
+Filip B. Maciejewski, Flavio Baccari, Zoltán Zimborás and Michał Oszmaniec, **Modeling and mitigation of cross-talk effects in readout noise with applications to the Quantum Approximate Optimization Algorithm**, Quantum **5**, 464 (2021). [Version of record and bibliographic data](https://quantum-journal.org/papers/q-2021-06-01-464/).
+
+Used locations are Section 2 for a cluster- and neighbor-based stochastic readout model and Sections 3–4 for calibration and mitigation. The additive calibrated law of the binary copy theorem is a particular reporting model.
 
 ## Scrambling under noise
 

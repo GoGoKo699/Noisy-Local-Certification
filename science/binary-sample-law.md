@@ -2,6 +2,8 @@
 
 We consider the binary promise that every supplied copy is either a known pure state $`\psi`$ or the maximally mixed state $`\tau=I/2^n`$. Each input qubit supplies at most one destructive projective measurement report, independently corrupted by a known binary symmetric channel. Complete knowledge of the target, unlimited classical computation, and arbitrary classical feedback are allowed.
 
+For a calibrated additive law with correlated errors within a copy, see [the centered collision law](correlated-readout.md). This chapter develops the sharper finite-size bounds for independent errors.
+
 The main result identifies the optimal exponential copy rate. A fixed computational basis attains that rate. The converse applies to all allowed protocols, including protocols that interleave measurements of different copies.
 
 All logarithms are natural. We use the notation
