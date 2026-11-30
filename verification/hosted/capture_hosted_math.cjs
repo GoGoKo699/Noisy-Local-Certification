@@ -94,6 +94,18 @@ function inspectArticle(root, expected) {
     // together would confuse (a+b)/c with a/(b+c), and similarly for scripts.
     const children=[...e.children].filter(c=>!['annotation','annotation-xml','mspace'].includes(c.localName))
       .map(c=>canonical(c,operators,variant));
+    // GitHub can split a numeric equation tag into separate text nodes.
+    // Join only those nodes in the dedicated label cell, preserving the text.
+    if (tag === 'mlabeledtr') {
+      const label = children[0]?.[0];
+      if (label?.[0] === 'mtd') {
+        const tokens = label[2];
+        if (tokens.every(token => token[0] === 'mtext' && token[2] === '')) {
+          const text = tokens.map(token => token[1]).join('');
+          if (/^\(\d+[a-z]?\)$/.test(text)) label[2] = [['mtext', text, '']];
+        }
+      }
+    }
     if (['math','mrow','mstyle','semantics'].includes(tag)) return children.flat();
     const semantic={};
     for (const name of ['notation','accent','accentunder','linethickness','bevelled','open','close','separators']) if(e.hasAttribute(name)) semantic[name]=e.getAttribute(name);
