@@ -74,8 +74,9 @@ O_\psi
    T_{\theta_B,z}\otimes
    |z_{\theta_B}\rangle\langle z_{\theta_B}|.
 \end{gathered}
-\tag{1}
 ```
+
+Equation (1).
 
 This is Du et al.'s conditional-fidelity observable, their Eq. (33). Their Theorem 5, with the retained subsystem chosen to be one qubit, states that its spectral gap is bounded below by a positive universal constant except on a Haar set of probability $`\exp[-\Omega(n)]`$. Their Appendix A, Eq. (A2), gives the local-shadow score used to measure it; Appendix F.1 proves the fidelity promises associated with its gap. These are ideal-measurement statements. [Du et al., v3](https://arxiv.org/html/2509.17580v3)
 
@@ -93,8 +94,9 @@ Define the target-specific gap
 \gamma_\psi
  =1-\lambda_{\max}\!\left(O_\psi\big|_{\psi^\perp}\right).
 \end{gathered}
-\tag{2}
 ```
+
+Equation (2).
 
 If $`0\lt \gamma\leq\gamma_\psi`$, the spectral decomposition gives
 
@@ -111,8 +113,9 @@ F_\psi(\rho)
  \leq\mu_\psi(\rho)
  \leq 1-\gamma\,[1-F_\psi(\rho)].
 \end{gathered}
-\tag{3}
 ```
+
+Equation (3).
 
 The good and bad promises are separated in this observable whenever
 
@@ -120,8 +123,9 @@ The good and bad promises are separated in this observable whenever
 \begin{gathered}
 G:=\gamma\varepsilon_{\mathrm b}-\varepsilon_{\mathrm g}\gt 0.
 \end{gathered}
-\tag{4}
 ```
+
+Equation (4).
 
 In particular, exact-target certification works for every fixed $`\varepsilon_{\mathrm b}\in(0,1)`$. A robust example is $`\varepsilon_{\mathrm g}=\gamma\varepsilon_{\mathrm b}/2`$. The condition in (4) is part of the sufficient theorem: the argument does not claim to certify every arbitrarily prescribed pair of tolerant fidelity thresholds.
 
@@ -144,8 +148,9 @@ g_\theta(x)
    \bigl(3P_{\theta_A,x_A}-I_A\bigr)
  \right].
 \end{gathered}
-\tag{5}
 ```
+
+Equation (5).
 
 Since the two eigenvalues of $`3P-I`$ are $`2`$ and $`-1`$, including the zero-weight convention above gives the uniform bound
 
@@ -153,8 +158,9 @@ Since the two eigenvalues of $`3P-I`$ are $`2`$ and $`-1`$, including the zero-w
 \begin{gathered}
 -1\leq g_\theta(x)\leq2.
 \end{gathered}
-\tag{6}
 ```
+
+Equation (6).
 
 To verify unbiasedness, condition on the basis and outcome on $`B`$. If the resulting input state on $`A`$ is $`\sigma`$, the average single-qubit reconstruction satisfies
 
@@ -174,8 +180,9 @@ For example, this follows by inserting the Bloch-vector expressions for $`P`$ an
  =\mathrm{Tr}(O_\psi\rho)
  =\mu_\psi(\rho).
 \end{gathered}
-\tag{7}
 ```
+
+Equation (7).
 
 No physical measurement on $`A`$ depends on the outcomes on $`B`$. The conditional target state in (5) is used only in classical postprocessing. Thus the notation for a conditional state does not introduce measurement feedback or require retaining an unmeasured quantum subsystem.
 
@@ -192,8 +199,9 @@ K_q=
  =\frac1s
  \begin{pmatrix}1-q&-q\\-q&1-q\end{pmatrix}.
 \end{gathered}
-\tag{8}
 ```
+
+Equation (8).
 
 For each chosen basis pattern, define the corrected score on the reported string $`y`$ by
 
@@ -202,8 +210,9 @@ For each chosen basis pattern, define the corrected score on the reported string
 h_\theta(y)
  =\bigl[(K_q^{-1})^{\otimes n}g_\theta\bigr](y).
 \end{gathered}
-\tag{9}
 ```
+
+Equation (9).
 
 Explicitly, with $`d_H`$ denoting Hamming distance,
 
@@ -213,8 +222,9 @@ h_\theta(y)
  =s^{-n}\sum_{x\in\{0,1\}^n}
    (1-q)^{n-d_H(x,y)}(-q)^{d_H(x,y)}g_\theta(x).
 \end{gathered}
-\tag{10}
 ```
+
+Equation (10).
 
 Negative coefficients are weights in a classical estimator. They are not probabilities or physical inverse operations.
 
@@ -234,8 +244,9 @@ Together with (7), this proves
 \mathbb E_{\theta,y\mid\rho}[h_\theta(y)]
  =\mu_\psi(\rho).
 \end{gathered}
-\tag{11}
 ```
+
+Equation (11).
 
 Each inverse row has absolute sum $`s^{-n}`$ and ordinary sum one. Apply the inverse to $`g_\theta-1/2`$, whose absolute value is at most $`3/2`$, to obtain
 
@@ -244,8 +255,9 @@ Each inverse row has absolute sum $`s^{-n}`$ and ordinary sum one. Apply the inv
 \left|h_\theta(y)-\frac12\right|
  \leq\frac32s^{-n}.
 \end{gathered}
-\tag{12}
 ```
+
+Equation (12).
 
 Thus every corrected observation lies in a common interval of width $`3s^{-n}`$.
 
@@ -263,8 +275,9 @@ N\geq
  \log\frac1\alpha
  \right\rceil
 \end{gathered}
-\tag{13}
 ```
+
+Equation (13).
 
 independent copies.
 
@@ -303,8 +316,9 @@ Consequently, a valid fidelity interval is
  \leq F_\psi(\rho)
  \leq\min\{1,\widehat\mu+r_N\}.
 \end{gathered}
-\tag{14}
 ```
+
+Equation (14).
 
 This interval estimates fidelity through the witness inequalities (3); it is not an assertion that $`\mu_\psi(\rho)`$ equals fidelity.
 
@@ -320,8 +334,9 @@ a_n=1-q_n,
  \eta_n=C\left[n b_n^{n/2}+n^2a_n^n\right],
  \quad C=1024.
 \end{gathered}
-\tag{15}
 ```
+
+Equation (15).
 
 The [uniform concentration theorem](uniform-concentration.md) supplies a Haar event of probability at least $`1-e^{-80n^2}`$ on which every admissible normalized noisy product effect has likelihood ratio within $`\eta_n`$ of one. Its transcript consequence holds for arbitrary classical interleaving of copies with a deterministic copy cap. Testing $`\psi`$ against $`\tau=I/2^n`$, with both errors at most $`\alpha`$, requires
 
@@ -331,8 +346,9 @@ N\geq\frac{2(1-2\alpha)^2}{\eta_n^2}
  \geq
  \frac{(1-2\alpha)^2}{2C^2n^4b_n^n}.
 \end{gathered}
-\tag{16}
 ```
+
+Equation (16).
 
 The second inequality uses $`a_n\leq\sqrt{b_n}`$. The first follows from a transcript relative-entropy bound $`D(P_\psi\|P_\tau)\leq N\eta_n^2`$ and Pinsker's inequality. In particular, arbitrary classical interleaving does not cost an additional factor of $`n`$ in (16).
 
@@ -353,8 +369,9 @@ N\geq
  \frac{(1-2\alpha)^2}{2C^2}
  \frac{e^{nq_n}}{n^4}.
 \end{gathered}
-\tag{17}
 ```
+
+Equation (17).
 
 The more accurate expression (16) retains $`b_n^{-n}`$. No assumption that $`q_n`$ is bounded away from zero is used in this argument.
 

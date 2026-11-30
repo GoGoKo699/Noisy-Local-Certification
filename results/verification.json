@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at_utc": "2026-11-30T11:46:31.095055+00:00",
+  "checked_at_utc": "2026-11-30T11:51:39.698667+00:00",
   "environment": {
     "python": "3.12.14",
     "numpy": "2.3.5"
@@ -472,18 +472,18 @@
     "references/RELATED_WORK.md": "83f5144f1f2e418904a5d7866d1007773fb7ae55f674c8d1ad1fb698861d5ba8",
     "requirements.txt": "7bd6b8946940b79948c548c8048e545684b91c8edc9444d8dfc0c8f76a97c0a7",
     "science/README.md": "40dafc75eb882f2d5d5905e3066d0bbcad9075bc5a1dd1f56a88174637608f32",
-    "science/acquisition-and-control.md": "d26f29d13def2e00b02dbb2a345946dcb75f6104fc056ebf4cfc770cad161c46",
-    "science/binary-sample-law.md": "4fe45382e194c13a51fded307672d5e07e9ca19a92b46e48bd703362868b86b1",
-    "science/circuit-targets.md": "fdf63f595a2310b363b806ad68e2082a0f1c04d65ab5707ab6fb5a9864f6a82c",
+    "science/acquisition-and-control.md": "9c5d8c2cc2e68d9c947211a3b4bd98b745badc6cb56b6f964ccdccaec6024356",
+    "science/binary-sample-law.md": "1ca437d2987d28a973be567d79b824f4685e1a5874c947ddd6d5b4dbe82b485d",
+    "science/circuit-targets.md": "5be7a69b28bc27838d236949cf7479344ff26dc61d3e8ab773d6be223c51fd70",
     "science/correlated-readout.md": "9e9fa0927c66201afe8228c6c40b9167e8be655fa466a3005af786c232efe375",
-    "science/fidelity-certification.md": "4903b9b43885a0678d740deebc447dcd0680fe550a1175d609cca156120eed77",
+    "science/fidelity-certification.md": "3033331c3dd9bcb7ca86b19c5e7e14ec7ec7643bd86a22b9fc7ea6bc7522eb08",
     "science/model-and-results.md": "ede2baa0436ef737048634d8dee6f1d068c5a7815fddcee92803645e9bda934d",
     "science/noisy-readout-sister.md": "3bcd7c7f02ce7734c8ded30679b4eb25127f1c016022c7c1590902594ca34205",
-    "science/uniform-concentration.md": "c30dd3e70d72ba208a12e5e982462d08adef7827f39029970cf26fc7e99ad0b9",
+    "science/uniform-concentration.md": "4173e19a3f637d39c9ca533ca6c4bbfb13923641fd17b5616287c1a2288f485e",
     "verification/README.md": "4751f1ac93c7ad5bdc40713b7925b0bd012fde3e8e8733acb3138df5006b0753",
     "verification/hosted/capture_hosted_math.cjs": "d8b629acce7a2d240bb65f76ec60ebb558c65c3ad66226d9e05103e49c96c970",
     "verification/hosted/check_rendered_math.py": "edbc2d72af94e96b78166d74b66fcea150134f2f3ebaaea121e9057768e1dbfe",
-    "verification/math-contract.json": "5114aedd2f6407e6dd427e4bdcb7e530980ca0941d25624f1f9715b1de9b95dd"
+    "verification/math-contract.json": "c7a1d90f4f45bfab785e5f41d4a374d826607268d87e23cc42811d24b10930a9"
   },
   "scope": "Finite formula, instrument and score checks. Analytical proofs establish the asymptotic claims.",
   "status": "pass",
