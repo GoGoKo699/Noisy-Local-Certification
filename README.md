@@ -32,7 +32,7 @@ Ideal local constant-copy certification and fixed-measurement noise suppression 
 
 Start with [the experiment, assumptions and theorem map](science/model-and-results.md). The [science index](science/README.md) connects the complete proofs, fidelity threshold, circuit-design extension and acquisition/control comparisons. The [reference list](references/REFERENCES.md) gives source versions and theorem locations.
 
-The sister project [Quantum Shallow Circuit Certification](https://github.com/GoGoKo699/Quantum-Shallow-Circuit-Certification) studies the same bit-flip detector in a circuit experiment with product probes and forward replay. [Compare the two acquisition models](science/noisy-readout-sister.md).
+In related work, [Quantum Shallow Circuit Certification](https://github.com/GoGoKo699/Quantum-Shallow-Circuit-Certification) studies the same bit-flip detector in a circuit experiment with product probes and forward replay. [Compare the two acquisition models](science/noisy-readout-sister.md).
 
 ## Learn the mechanism
 
